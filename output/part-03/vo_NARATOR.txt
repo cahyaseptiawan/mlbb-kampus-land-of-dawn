@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: NARATOR (PART-03) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[05] (SCENE 2: FAKTA JAM 06.45 PAGI (`0:10 – 0:55`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : tenang, membuka misteri
+     Teks VO      : Langkah Gusion menjauh di ujung koridor. Untuk pertama kalinya, Lesley menyadari satu hal: **Gusion mungkin tidak sejalan dengan apa yang terjadi di dalam yayasan keluarganya sendiri.**
+
+[10] (SCENE 3: THE TURN — MARKAS PERS KAMPUS & ALUCARD (`0:55 – 1:55`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : meningkatkan rasa penasaran
+     Teks VO      : Rupanya, kasus kecelakaan lima tahun lalu bukan rahasia yang benar-benar mati. Alucard pernah mendengarnya saat pertama kali masuk Pers Kampus—dan kasus itu ditutup paksa dalam semalam.
+
+[16] (SCENE 4: CLIFFHANGER — REKAMAN CCTV YANG DIHAPUS! (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : mencekam, cepat
+     Teks VO      : Kini Lesley tahu siapa yang memburunya. Namun tanpa rekaman CCTV—bagaimana cara mereka membuktikan jebakan itu dalam tiga hari?!

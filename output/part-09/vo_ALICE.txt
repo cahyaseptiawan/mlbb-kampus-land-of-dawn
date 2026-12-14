@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: ALICE (PART-09) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — SENTILAN BALIK LESLEY (`0:00 – 0:16`))
+     Arahan Emosi : lantang, puas
+     Teks VO      : Karena tidak ada bukti pembelaan, saya nyatakan beasiswa Lesley Vance dicabut permanen dan—
+
+[03] (SCENE 1: HOOK — SENTILAN BALIK LESLEY (`0:00 – 0:16`))
+     Arahan Emosi : tertegun kaku
+     Teks VO      : Apa maksudmu?!
+
+[08] (SCENE 3: THE TURN — VIDEO DIPUTAR & VONIS PAK TIGREAL (`0:55 – 1:55`))
+     Arahan Emosi : memotong cepat dengan suara keras, menutupi panik
+     Teks VO      : **Cukup!** Sungguh memalukan ada panitia yang bertindak kotor tanpa sepengetahuan saya! Pak Tigreal, saya sendiri yang menuntut mahasiswa ini langsung diskors berat!

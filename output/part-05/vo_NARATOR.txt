@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: NARATOR (PART-05) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — KABUR DARI SATPAM (`0:00 – 0:10`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : cepat
+     Teks VO      : Hanya selisih dua detik sebelum lampu senter satpam menyapu gudang—Gusion menarik Lesley keluar lewat koridor belakang.
+
+[08] (SCENE 2: MOMEN HANGAT DI BELAKANG KANTIN (`0:10 – 1:15`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : hangat
+     Teks VO      : Di balik sikap dinginnya, dinding es di antara anak beasiswa dan pewaris Paxley... mulai retak sedikit demi sedikit.
+
+[09] (SCENE 3: THE TURN — FOTO MISTERIUS YANG TERSELIP (`1:15 – 1:52`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : misterius
+     Teks VO      : Sesampainya di rumah kos, Lesley baru menyadari selembar foto tua sempat terselip dari kardus gudang arsip tadi.
+
+[14] (SCENE 4: CLIFFHANGER — TAGIHAN 150 JUTA! (`1:52 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : menusuk emosi
+     Teks VO      : Alice tidak mau menunggu tiga hari! Ia baru saja menyerang titik terlemah Lesley—keluarganya!

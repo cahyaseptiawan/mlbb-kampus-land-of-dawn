@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: LESLEY (PART-10) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — PERINGATAN MISTERIUS AAMON (`0:00 – 0:25`))
+     Arahan Emosi : mata menyala marah
+     Teks VO      : Anda mengancam adik saya?! Kalau Keluarga Paxley memang tidak bersalah atas kematian Ayah... kenapa Anda begitu takut kebenarannya terbongkar?!
+
+[06] (SCENE 2: PERAYAAN HANGAT GENG KAMPUS (`0:25 – 1:00`))
+     Arahan Emosi : tersenyum tulus lembut
+     Teks VO      : Makasih banyak ya semuanya... Alucard, Miya, Chou... dan makasih juga, Gusion.
+
+[08] (SCENE 3: THE TURN — KARDUS "VANCE" KOSONG MELOMPONG! (`1:00 – 1:52`))
+     Arahan Emosi : tercekat syok
+     Teks VO      : Kosong?! Nggak mungkin! Kemarin kardus ini masih penuh berkas!
+
+[10] (SCENE 3: THE TURN — KARDUS "VANCE" KOSONG MELOMPONG! (`1:00 – 1:52`))
+     Arahan Emosi : menatap tajam bayangan jaket di layar
+     Teks VO      : Jaket biru tua dengan garis emas... itu seragam khusus anggota inti **Keluarga Paxley**!

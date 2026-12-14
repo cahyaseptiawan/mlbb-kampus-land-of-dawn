@@ -1,0 +1,24 @@
+=== FILE VO TERPISAH: ALUCARD (PART-03) ===
+Total Baris: 5
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[07] (SCENE 3: THE TURN — MARKAS PERS KAMPUS & ALUCARD (`0:55 – 1:55`))
+     Arahan Emosi : datar, sibuk di meja
+     Teks VO      : Maaf, anak baru. Pers Kampus nggak ikut campur drama ospek. Apalagi kalau berurusan sama Yayasan Paxley.
+
+[09] (SCENE 3: THE TURN — MARKAS PERS KAMPUS & ALUCARD (`0:55 – 1:55`))
+     Arahan Emosi : terdiam sejenak, mata menajam serius
+     Teks VO      : ...**Vance**? Proyek lima tahun lalu? Tunggu—kamu anaknya Pak Vance?
+
+[11] (SCENE 3: THE TURN — MARKAS PERS KAMPUS & ALUCARD (`0:55 – 1:55`))
+     Arahan Emosi : berdiri cepat, memutar kursi ke arah laptop
+     Teks VO      : Duduk. Kunci pintunya, Chou. Kita cek server CCTV ruang administrasi sekarang.
+
+[12] (SCENE 4: CLIFFHANGER — REKAMAN CCTV YANG DIHAPUS! (`1:55 – 2:25`))
+     Arahan Emosi : tegang, menatap monitor
+     Teks VO      : Sial... kita telat sepuluh menit! Rekaman CCTV koridor ruang administrasi dari jam enam tiga puluh sampai jam tujuh **baru saja dihapus permanen!**
+
+[14] (SCENE 4: CLIFFHANGER — REKAMAN CCTV YANG DIHAPUS! (`1:55 – 2:25`))
+     Arahan Emosi : suara berat, menunjuk baris merah di layar
+     Teks VO      : Bukan senior panitia, Chou. Lihat kode otorisasinya... file ini dihapus langsung dari akun keamanan tingkat atas milik... **Kantor Wakil Rektor!**

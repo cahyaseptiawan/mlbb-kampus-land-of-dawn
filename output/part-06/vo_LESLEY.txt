@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-06) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — JANJI KAKAK PADA HARLEY (`0:00 – 0:18`))
+     Arahan Emosi : lembut namun sangat tegas
+     Teks VO      : Dengar Kakak, Harley. Kamu nggak boleh berhenti sekolah! Surat ini cuma gertakan supaya aku mundur sebelum sidang komite. Kakak janji... besok Kakak bakal balikin keadaan.
+
+[06] (SCENE 2: ESKALASI — FITNAH VIRAL DI MADING KAMPUS (`0:18 – 1:15`))
+     Arahan Emosi : menahan Chou, suara dingin tajam menatap senior
+     Teks VO      : Jangan, Chou. Jangan kasih mereka alasan buat ngeluarin kita lewat jalur kekerasan. Nikmati aja tawamu hari ini, Kak... **karena besok giliran kamu yang nggak bakal bisa tertawa.**
+
+[13] (SCENE 4: CLIFFHANGER — SOSOK BLAZER MERAH MARUN (`1:55 – 2:25`))
+     Arahan Emosi : berbisik tegas
+     Teks VO      : Kita sudah punya senjatanya. Tapi kalau Alice tahu video ini ada... dia nggak bakal tinggal diam sampai besok.

@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: CHOU (PART-06) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[05] (SCENE 2: ESKALASI — FITNAH VIRAL DI MADING KAMPUS (`0:18 – 1:15`))
+     Arahan Emosi : emosi memuncak, maju mengepalkan tangan
+     Teks VO      : Heh, mulutmu jaga ya! Dari kemarin kamu yang nyebar fitnah—sini biar aku ajarin sopan santun!
+
+[08] (SCENE 3: THE TURN — PENEMUAN BUKTI DASHCAM ALUCARD (`1:15 – 1:55`))
+     Arahan Emosi : melotot girang
+     Teks VO      : Dan mobil boks itu punya **kamera dashcam** yang selalu nyala?!
+
+[11] (SCENE 4: CLIFFHANGER — SOSOK BLAZER MERAH MARUN (`1:55 – 2:25`))
+     Arahan Emosi : kaget menunjuk layar
+     Teks VO      : Eh—tunggu! Siapa wanita yang ngasih amplop uang di pojok kiri video itu?! Wajahnya kepotong, tapi lihat bajunya...

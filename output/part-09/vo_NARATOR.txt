@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: NARATOR (PART-09) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[06] (SCENE 3: THE TURN — VIDEO DIPUTAR & VONIS PAK TIGREAL (`0:55 – 1:55`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : memuaskan!
+     Teks VO      : Seisi ruang sidang langsung gempar! Di layar besar, aksi curang si senior panitia terpampang jelas tanpa bisa dibantah!
+
+[09] (SCENE 3: THE TURN — VIDEO DIPUTAR & VONIS PAK TIGREAL (`0:55 – 1:55`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : tajam
+     Teks VO      : Alice memang licik—karena wajahnya terpotong di video, ia langsung mengorbankan anak buahnya sendiri demi menyelamatkan jabatannya!
+
+[11] (SCENE 4: CLIFFHANGER — PANGGILAN DINGIN AAMON (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : mencekam tiba-tiba
+     Teks VO      : Namun tepat saat mereka mengira badai sudah berlalu... penguasa Yayasan Paxley akhirnya turun tangan sendiri.

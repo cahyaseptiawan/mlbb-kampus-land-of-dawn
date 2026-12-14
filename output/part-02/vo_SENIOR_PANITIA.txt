@@ -1,0 +1,8 @@
+=== FILE VO TERPISAH: SENIOR_PANITIA (PART-02) ===
+Total Baris: 1
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — PENGHINAAN DI DEPAN AULA (`0:00 – 0:12`))
+     Arahan Emosi : angkuh, lantang di mikrofon
+     Teks VO      : Lesley Vance! Hasil verifikasi pagi ini menyatakan data nilai dan berkas beasiswamu **terindikasi palsu**! Kampus ini bukan tempat untuk penipu—silakan keluar dari aula sekarang!

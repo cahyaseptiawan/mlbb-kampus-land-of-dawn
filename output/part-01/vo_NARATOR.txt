@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: NARATOR (PART-01) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 2: KONTEKS KILAT — GERBANG & MISI LESLEY (`0:09 – 0:45`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : tenang, membangun rasa ingin tahu
+     Teks VO      : Tiga puluh menit sebelumnya... ini adalah **Universitas Land of Dawn**. Kampus paling bergengsi yang biasanya hanya diisi anak-anak konglomerat. Dan gadis ini adalah **Lesley Vance**—satu dari sedikit mahasiswa yang masuk lewat jalur beasiswa penuh.
+
+[05] (SCENE 3: ESKALASI — TABRAKAN & PENGHINAAN UANG (`0:45 – 1:30`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : cepat, menaikkan tensi
+     Teks VO      : Namun baru sepuluh langkah masuk gedung utama, nasib langsung mempertemukan Lesley dengan orang paling berbahaya di kampus ini.
+
+[15] (SCENE 5: THE TURN & CLIFFHANGER — AULA OSPEK (`1:56 – 2:20`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : berat, menegangkan
+     Teks VO      : Namun kejutan sebenarnya... baru menunggu di Aula Ospek.
+
+[19] (SCENE 5: THE TURN & CLIFFHANGER — AULA OSPEK (`1:56 – 2:20`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : nada mendesak, *cliffhanger*
+     Teks VO      : Baru satu jam menginjak kampus ini, siapa yang menjebak Lesley?!

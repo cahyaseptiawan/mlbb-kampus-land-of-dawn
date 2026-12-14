@@ -22,17 +22,23 @@ mlbb-kampus-land-of-dawn/
 │   ├── 01-master-roadmap-70-part.md            # Peta besar 70 Part (7 Arc × 10 Part) + benang merah misteri
 │   ├── 02-kunci-karakter-dan-vo.md             # Kunci Karakter (Visual Lock, Turnaround Prompt, Lokasi Lock) & VO Casting
 │   ├── 03-panduan-drama-china-dan-antiglitch.md# Formula Drama China Short YouTube + SOP Anti-Glitch AI & Subtitle
-│   └── 04-arc-1-outline-part-1-10.md           # Rincian plot Part 1–10 (Hook, Eskalasi, Turn, Cliffhanger)
+│   ├── 04-arc-1-outline-part-1-10.md           # Rincian plot Part 1–10 (Hook, Eskalasi, Turn, Cliffhanger)
+│   ├── 05-referensi-produksi-youtube-dan-workflow.md # Workflow Kling+ElevenLabs+CapCut, Safe Zone 9:16, BGM/SFX & Strategi Upload
+│   └── 06-master-outline-part-11-70.md         # Outline lengkap Part 11 sampai Part 70 (Arc 2–Arc 7)
 ├── scripts/
-│   ├── TEMPLATE-PART.md                        # Template naskah standar untuk Part 4–70
+│   ├── TEMPLATE-PART.md                        # Template naskah standar untuk Part 11–70
 │   └── arc-01/
-│       ├── part-01.md                          # Naskah Produksi Lengkap Part 1 (2:20)
-│       ├── part-02.md                          # Naskah Produksi Lengkap Part 2 (2:25)
-│       └── part-03.md                          # Naskah Produksi Lengkap Part 3 (2:25)
+│       └── part-01.md ... part-10.md           # Naskah Produksi Lengkap FULL ARC 1 (10 Part = ±23 menit)
+├── tools/
+│   ├── extract_production_pack.py              # Ekstrak otomatis file VO terpisah per karakter + shotlist CSV
+│   └── generate_safe_zone_overlay.py           # Generator overlay PNG transparan Safe Zone 1080×1920
+├── output/                                     # Hasil otomatis ekstraksi VO per karakter & shotlist CSV (Part 1–10)
 └── assets/
+    ├── PROMPTS_MASTER_REFERENCE.txt            # Kumpulan prompt siap copy-paste untuk Master Reference Image
+    ├── youtube_shorts_safe_zone_1080x1920.png  # Overlay PNG transparan siap pakai di CapCut / Premiere Pro
     ├── characters/                             # Simpan Master Reference Image (Turnaround Sheet) karakter
     ├── locations/                              # Simpan Master Reference Image lokasi kampus
-    └── audio/                                  # Simpan hasil rekaman/TTS VO Narator, VO Karakter, BGM & SFX
+    └── audio/                                  # Simpan file VO Narator, VO Karakter, BGM & SFX
 ```
 
 ---

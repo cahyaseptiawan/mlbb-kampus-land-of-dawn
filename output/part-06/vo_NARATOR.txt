@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: NARATOR (PART-06) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 2: ESKALASI — FITNAH VIRAL DI MADING KAMPUS (`0:18 – 1:15`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : cepat, memancing emosi
+     Teks VO      : Pagi harinya, fitnah yang lebih kejam sudah tersebar ke seluruh grup mahasiswa Universitas Land of Dawn.
+
+[10] (SCENE 4: CLIFFHANGER — SOSOK BLAZER MERAH MARUN (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : mencekam
+     Teks VO      : Di layar monitor, semuanya terekam jelas! Jam enam empat puluh empat pagi, senior panitia itu menukar berkas asli Lesley dengan berkas palsu!
+
+[14] (SCENE 4: CLIFFHANGER — SOSOK BLAZER MERAH MARUN (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : cliffhanger keras
+     Teks VO      : Dan benar saja—di lantai atas rektorat, Alice baru saja memerintahkan orang-orangnya merebut bukti itu malam ini juga!

@@ -1,0 +1,24 @@
+=== FILE VO TERPISAH: NARATOR (PART-07) ===
+Total Baris: 5
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 2: HASUTAN DI RUANG AAMON (`0:16 – 1:10`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : misterius
+     Teks VO      : Selesai mengancam anak buahnya, Alice langsung menemui penguasa tertinggi kampus—**Aamon Paxley**.
+
+[06] (SCENE 2: HASUTAN DI RUANG AAMON (`0:16 – 1:10`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : membangun kecurigaan
+     Teks VO      : Jawaban dingin Aamon seolah memberi lampu hijau bagi Alice. Namun tanpa mereka tahu... seseorang sudah berdiri di balik pintu yang sedikit terbuka.
+
+[10] (SCENE 3: THE TURN — KONFRONTASI GUSION VS AAMON (`1:10 – 1:55`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : dramatis
+     Teks VO      : Gusion berbalik pergi membanting pintu. Untuk pertama kalinya, sang adik resmi berdiri di pihak yang berlawanan dengan kakaknya sendiri!
+
+[11] (SCENE 4: CLIFFHANGER — PERAMPOKAN DI PARKIRAN GELAP (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : mencekam, cepat
+     Teks VO      : Malam sebelum Sidang Komite... di parkiran belakang yang gelap, Alucard pulang sendirian membawa satu-satunya flashdisk bukti dashcam.
+
+[13] (SCENE 4: CLIFFHANGER — PERAMPOKAN DI PARKIRAN GELAP (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : terengah tegang
+     Teks VO      : Dua orang bertopeng langsung menyerbu dari balik pilar! Jika flashdisk itu jatuh ke tangan mereka malam ini... tamatlah seluruh harapan Lesley besok pagi!

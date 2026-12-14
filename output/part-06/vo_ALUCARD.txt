@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: ALUCARD (PART-06) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[07] (SCENE 3: THE TURN — PENEMUAN BUKTI DASHCAM ALUCARD (`1:15 – 1:55`))
+     Arahan Emosi : mantap, tersenyum miring
+     Teks VO      : Mereka boleh saja menghapus CCTV kampus... tapi mereka lupa satu hal! Setiap jam enam tiga puluh pagi, ada **mobil boks pengantar logistik kantin** yang parkir persis menghadap jendela kaca ruang administrasi!
+
+[09] (SCENE 3: THE TURN — PENEMUAN BUKTI DASHCAM ALUCARD (`1:15 – 1:55`))
+     Arahan Emosi : menekan tombol PLAY di keyboard
+     Teks VO      : Tepat sekali. Aku baru saja minta salinannya dari sopir kantin. Lihat sendiri siapa yang main kotor di balik layar!
+
+[12] (SCENE 4: CLIFFHANGER — SOSOK BLAZER MERAH MARUN (`1:55 – 2:25`))
+     Arahan Emosi : suara rendah tajam
+     Teks VO      : Blazer merah marun dan sepatu hak hitam. Hanya ada satu petinggi kampus yang selalu memakai setelan itu.

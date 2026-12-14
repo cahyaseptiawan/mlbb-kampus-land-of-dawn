@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: AAMON (PART-09) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[12] (SCENE 4: CLIFFHANGER — PANGGILAN DINGIN AAMON (`1:55 – 2:25`))
+     Arahan Emosi : suara berat sangat tenang, mematikan suasana
+     Teks VO      : Selamat atas kemenanganmu, Lesley Vance. Tapi sebelum kamu pergi... **ikut saya ke lantai atas. Sekarang.**
+
+[14] (SCENE 4: CLIFFHANGER — PANGGILAN DINGIN AAMON (`1:55 – 2:25`))
+     Arahan Emosi : melirik tajam ke kamera tua Lesley
+     Teks VO      : Aku tidak sedang bicara denganmu, Gusion. Ini urusan antara **Yayasan Paxley... dan nama belakang Vance.**

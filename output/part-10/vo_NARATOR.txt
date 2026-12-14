@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: NARATOR (PART-10) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 1: HOOK — PERINGATAN MISTERIUS AAMON (`0:00 – 0:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : mencekam
+     Teks VO      : Aamon tidak menjawab. Ia hanya melangkah pergi meninggalkan ribuan tanda tanya di kepala Lesley.
+
+[07] (SCENE 2: PERAYAAN HANGAT GENG KAMPUS (`0:25 – 1:00`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : hangat berubah misterius
+     Teks VO      : Malam itu, untuk pertama kalinya Lesley merasakan hangatnya punya teman di kampus ini. Tapi peringatan dingin Aamon masih terus menghantui pikirannya.
+
+[11] (SCENE 3: THE TURN — KARDUS "VANCE" KOSONG MELOMPONG! (`1:00 – 1:52`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : misterius
+     Teks VO      : Baru saja Lesley mulai mempercayai Gusion—petunjuk baru justru kembali menyeret Keluarga Paxley ke pusaran misteri lima tahun lalu!
+
+[14] (SCENE 4: CLIFFHANGER ARC 2 — DATANGNYA GUINEVERE! (`1:52 – 2:30`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : penutup hype Arc 1 → Arc 2!
+     Teks VO      : Arc 1 resmi berakhir! Badai cinta segitiga dan perang bangsawan akan segera dimulai di **Arc 2 — Part 11!**

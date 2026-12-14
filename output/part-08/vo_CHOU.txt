@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: CHOU (PART-08) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — PENYELAMATAN CHOU DI PARKIRAN (`0:00 – 0:16`))
+     Arahan Emosi : energik, keren
+     Teks VO      : Heh! Main keroyokan di parkiran gelap? Hadapi dulu anak beasiswa jurusan Olahraga!
+
+[03] (SCENE 2: TWIST PINTAR — FLASHDISK UMPAN (`0:16 – 1:05`))
+     Arahan Emosi : panik
+     Teks VO      : Aduh, Bang! Flashdisk bukti dashcam-nya kebawa kabur sama mereka! Gimana sidang Lesley besok?!
+
+[05] (SCENE 2: TWIST PINTAR — FLASHDISK UMPAN (`0:16 – 1:05`))
+     Arahan Emosi : melotot lalu nyengir lebar
+     Teks VO      : Serius, Bang?! Jadi video aslinya aman?!

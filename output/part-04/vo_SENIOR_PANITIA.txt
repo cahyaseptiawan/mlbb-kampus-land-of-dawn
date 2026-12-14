@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: SENIOR_PANITIA (PART-04) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[05] (SCENE 2: KONTEKS & JEBAKAN SENIOR (`0:09 – 1:10`))
+     Arahan Emosi : tersenyum licik, menyodorkan surat
+     Teks VO      : Lesley Vance! Pak Tigreal menyuruhmu mengambil formulir klarifikasi asli di **Gudang Arsip Gedung Belakang** sekarang. Kalau telat, dianggap mengundurkan diri!
+
+[07] (SCENE 2: KONTEKS & JEBAKAN SENIOR (`0:09 – 1:10`))
+     Arahan Emosi : sinis
+     Teks VO      : Jangan banyak tanya, anak beasiswa! Ambil sendiri atau keluar sekarang!

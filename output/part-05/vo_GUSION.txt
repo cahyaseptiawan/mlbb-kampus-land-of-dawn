@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: GUSION (PART-05) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — KABUR DARI SATPAM (`0:00 – 0:10`))
+     Arahan Emosi : bisik tegas
+     Teks VO      : Kalau satpam nemuin kamu di gudang arsip tanpa izin, beasiswamu langsung dicabut detik ini juga! Ayo!
+
+[03] (SCENE 2: MOMEN HANGAT DI BELAKANG KANTIN (`0:10 – 1:15`))
+     Arahan Emosi : menyodorkan air, nada jauh lebih kalem
+     Teks VO      : Minum dulu. Kamu hampir aja bikin dirimu sendiri di-DO hari ini.
+
+[05] (SCENE 2: MOMEN HANGAT DI BELAKANG KANTIN (`0:10 – 1:15`))
+     Arahan Emosi : melirik kamera tua Lesley
+     Teks VO      : Kamera itu... beneran sepenting itu buat kamu?
+
+[07] (SCENE 2: MOMEN HANGAT DI BELAKANG KANTIN (`0:10 – 1:15`))
+     Arahan Emosi : terdiam sejenak, suara pelan tulus
+     Teks VO      : Kalau gitu... jaga baik-baik. Dan soal klarifikasi Pak Tigreal tadi, Miya sudah membereskan penundaan waktumu sampai sidang tiga hari lagi.

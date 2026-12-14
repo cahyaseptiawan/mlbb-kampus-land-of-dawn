@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: LESLEY (PART-05) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[04] (SCENE 2: MOMEN HANGAT DI BELAKANG KANTIN (`0:10 – 1:15`))
+     Arahan Emosi : mengambil botol, pelan
+     Teks VO      : ...Terima kasih, Gusion. Tadi di aula aku sempat mikir kamu bakal ikut mempermalukanku.
+
+[06] (SCENE 2: MOMEN HANGAT DI BELAKANG KANTIN (`0:10 – 1:15`))
+     Arahan Emosi : mengusap lensa kamera dengan lembut
+     Teks VO      : Ayahku dulu selalu bawa kamera ini ke mana-mana. Kata Ayah, kamera nggak pernah berbohong—beda sama orang-orang berkuasa. Sekarang cuma ini dan adikku Harley yang tersisa.
+
+[10] (SCENE 3: THE TURN — FOTO MISTERIUS YANG TERSELIP (`1:15 – 1:52`)) [EFEK: LIGHT REVERB / SUARA HATI - MULUT TERTUTUP]
+     Arahan Emosi : echo tipis, bingung penuh tanda tanya
+     Teks VO      : Tunggu... pria yang pakai pin pedang perak di sebelah Ayah ini... wajahnya sangat mirip Gusion dan Aamon! Dan di belakangnya tertulis: *'Sahabat Terbaik'*? Kalau Ayah dulu sahabat baik pemimpin Paxley... kenapa sekarang mereka justru ingin menutupi kematian Ayah?!
+
+[12] (SCENE 4: CLIFFHANGER — TAGIHAN 150 JUTA! (`1:52 – 2:25`))
+     Arahan Emosi : membaca surat, suara tercekat
+     Teks VO      : Seratus lima puluh juta rupiah... dalam empat puluh delapan jam?! Ini gila—bahkan sidang komite belum dimulai!

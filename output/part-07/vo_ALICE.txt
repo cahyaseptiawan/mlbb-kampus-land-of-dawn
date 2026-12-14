@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: ALICE (PART-07) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — WAJAH ASLI ALICE (`0:00 – 0:16`))
+     Arahan Emosi : suara rendah tajam, sangat dingin
+     Teks VO      : Satu tugas sederhana menyingkirkan mahasiswi miskin, dan kamu masih meninggalkan jejak kamera mobil logistik?! Kalau besok namaku terseret di sidang... **beasiswa, ijazah, dan masa depanmu habis malam ini juga.**
+
+[04] (SCENE 2: HASUTAN DI RUANG AAMON (`0:16 – 1:10`))
+     Arahan Emosi : manis penuh sandiwara
+     Teks VO      : Pak Ketua Yayasan, anak beasiswa bernama Lesley Vance itu bukan mahasiswa biasa. Dia sedang mengorek arsip lama lima tahun lalu bersama Pers Kampus. Kalau dibiarkan, nama Keluarga Paxley bisa hancur.

@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: CHOU (PART-03) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[06] (SCENE 3: THE TURN — MARKAS PERS KAMPUS & ALUCARD (`0:55 – 1:55`))
+     Arahan Emosi : semangat, berbisik keren
+     Teks VO      : Tenang, Les! Kalau butuh akses rekaman CCTV kampus tanpa ketahuan rektorat, cuma satu orang yang bisa bantu: **Bang Alucard**, Ketua Pers Kampus!
+
+[13] (SCENE 4: CLIFFHANGER — REKAMAN CCTV YANG DIHAPUS! (`1:55 – 2:25`))
+     Arahan Emosi : panik
+     Teks VO      : Hah?! Kok bisa dihapus? Senior panitia mana punya izin hapus CCTV kampus?!

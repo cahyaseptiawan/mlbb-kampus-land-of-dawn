@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: NARATOR (PART-08) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — PENYELAMATAN CHOU DI PARKIRAN (`0:00 – 0:16`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : cepat
+     Teks VO      : Dengan dua tendangan cepat, Chou langsung memukul mundur para preman—tetapi salah satu dari mereka berhasil menyambar flashdisk dari tas Alucard dan kabur!
+
+[07] (SCENE 3: THE TURN — TEKANAN LESLEY PADA PENGKHIANAT (`1:05 – 1:55`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : tajam
+     Teks VO      : Lima belas menit sebelum Sidang Komite dimulai, Lesley menemui satu orang terakhir—si senior panitia.
+
+[10] (SCENE 4: CLIFFHANGER — PINTU SIDANG KOMITE DIBUKA (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : membangun hype maksimal!
+     Teks VO      : Tepat pukul sembilan pagi, Sidang Komite Beasiswa resmi dimulai. Alice duduk penuh percaya diri sambil menggenggam flashdisk curian di tangannya—yakin seratus persen Lesley datang dengan tangan kosong!
+
+[12] (SCENE 4: CLIFFHANGER — PINTU SIDANG KOMITE DIBUKA (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : menggantung panas
+     Teks VO      : Alice tidak sadar... jebakan balik terbesar baru saja siap meledak di ruang sidang!

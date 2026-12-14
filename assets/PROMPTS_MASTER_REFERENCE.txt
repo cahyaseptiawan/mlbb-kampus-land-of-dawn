@@ -1,0 +1,47 @@
+====================================================================
+MASTER REFERENCE PROMPTS — UNIVERSITAS LAND OF DAWN (ARC 1)
+Copy-paste langsung ke Midjourney / Flux / Nano Banana / Whisk / Imagen
+Simpan hasilnya ke folder `assets/characters/` & `assets/locations/`
+====================================================================
+
+--- [1] CHAR_LESLEY_REF.png (Rasio 16:9 / 3:2) ---
+Character design turnaround sheet of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch strictly over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest, dark navy pleated knee-length skirt, brown leather sneakers, and a vintage black DSLR camera hanging around her neck. Three full-body views side by side: front view, side profile view, and three-quarter view. Neutral studio light grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style inspired by modern East Asian university dramas, ultra-sharp 4K reference sheet, five natural fingers, no text, no watermark.
+
+--- [2] CHAR_GUSION_REF.png (Rasio 16:9 / 3:2) ---
+Character design turnaround sheet of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, slim black trousers, black leather shoes, and a sleek silver wristwatch. Three full-body views side by side: front view, side profile view, and three-quarter view. Neutral studio light grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style inspired by modern East Asian university dramas, ultra-sharp 4K reference sheet, five natural fingers, no text, no watermark.
+
+--- [3] CHAR_CHOU_REF.png (Rasio 16:9 / 3:2) ---
+Character design turnaround sheet of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright energetic dark-brown eyes, friendly confident expression, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt, black athletic joggers, and white sneakers. Three full-body views side by side: front view, side profile view, and three-quarter view. Neutral studio light grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style inspired by modern East Asian university dramas, ultra-sharp 4K reference sheet, five natural fingers, no text, no watermark.
+
+--- [4] CHAR_AAMON_REF.png (Rasio 16:9 / 3:2) ---
+Character design turnaround sheet of Aamon, 26-year-old tall aristocratic East Asian male chairman with neatly swept-back dark ash-brown hair and sharp cold steel-blue eyes, stoic expression, wearing a bespoke midnight-blue three-piece business suit, crisp white dress shirt, dark silk tie, black dress shoes, and a distinctive gleaming silver sword-shaped lapel pin on his left collar. Three full-body views side by side: front view, side profile view, and three-quarter view. Neutral studio light grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style inspired by modern East Asian university dramas, ultra-sharp 4K reference sheet, five natural fingers, no text, no watermark.
+
+--- [5] CHAR_ALICE_REF.png (Rasio 16:9 / 3:2) ---
+Character design turnaround sheet of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes, burgundy lipstick, subtle composed smile, wearing a tailored crimson-and-black designer blazer suit, black silk blouse, pencil skirt, black heels, and dark pearl drop earrings. Three full-body views side by side: front view, side profile view, and three-quarter view. Neutral studio light grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style inspired by modern East Asian university dramas, ultra-sharp 4K reference sheet, five natural fingers, no text, no watermark.
+
+--- [6] CHAR_ALUCARD_REF.png (Rasio 16:9 / 3:2) ---
+Character design turnaround sheet of Alucard, 22-year-old tall East Asian male senior university student with layered golden-blonde hair reaching his collar, resolute blue eyes, wearing a fitted dark brown leather jacket over a charcoal henley shirt, dark jeans, brown boots, and a campus press lanyard badge around his neck. Three full-body views side by side: front view, side profile view, and three-quarter view. Neutral studio light grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style, ultra-sharp 4K reference sheet, five natural fingers, no text, no watermark.
+
+--- [7] CHAR_MIYA_REF.png (Rasio 16:9 / 3:2) ---
+Character design turnaround sheet of Miya, 21-year-old graceful East Asian female university student council president with long straight pale silver-blue hair tied half-up with a dark navy ribbon, calm clear blue eyes, wearing a tailored light-blue and white student council blazer with a small gold president badge, pleated dark navy skirt, and neat loafers. Three full-body views side by side: front view, side profile view, and three-quarter view. Neutral studio light grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style, ultra-sharp 4K reference sheet, five natural fingers, no text, no watermark.
+
+--- [8] CHAR_TIGREAL_REF.png (Rasio 16:9 / 3:2) ---
+Character design turnaround sheet of Tigreal, 43-year-old broad-shouldered authoritative male university professor with neat short brown hair, neatly trimmed short beard, firm honest eyes, wearing a crisp white dress shirt, dark brown tweed vest, navy tie, charcoal slacks, brown dress shoes, holding a neat brown leather clipboard. Three full-body views side by side: front view, side profile view, and three-quarter view. Neutral studio light grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style, ultra-sharp 4K reference sheet, five natural fingers, no text, no watermark.
+
+--- [9] CHAR_HARLEY_REF.png (Rasio 16:9 / 3:2) ---
+Character design turnaround sheet of Harley, 15-year-old cheerful East Asian teenage boy with tousled light-brown hair, bright expressive amber eyes, wearing a neat high-school white shirt with a dark blue sweater vest, red tie, dark trousers, and sneakers. Three full-body views side by side: front view, side profile view, and three-quarter view. Neutral studio light grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style, ultra-sharp 4K reference sheet, five natural fingers, no text, no watermark.
+
+--- [10] LOC_GERBANG_KAMPUS.png (Rasio 9:16 Vertikal) ---
+Grand modern-classical prestige university main gate with towering white marble pillars, ornate dark iron gates, a refined gold architectural crest above the gate, luxury black sedan passing by on a wide driveway, manicured cherry-blossom lined walkway, bright crisp morning sunlight, vertical 9:16 cinematic background, high-budget semi-realistic 3D anime realism, crisp 4K detail, no people, no watermark.
+
+--- [11] LOC_KORIDOR_KAMPUS.png (Rasio 9:16 Vertikal) ---
+Prestigious modern university indoor corridor with polished cream marble floors, tall floor-to-ceiling glass windows letting in warm golden morning sunlight, sleek wooden bulletin boards and navy-and-gold decorative university banners hanging neatly from the high ceiling, clean architectural perspective, vertical 9:16 cinematic background, high-budget semi-realistic 3D anime realism, crisp 4K detail, no people, no watermark.
+
+--- [12] LOC_AULA_BESAR.png (Rasio 9:16 Vertikal) ---
+Massive luxury university auditorium hall interior with tiered dark-red velvet seating, grand elevated polished wooden stage, large central dark LED projection screen, ornate navy-and-gold emblem medallion mounted above the stage, dramatic warm architectural spotlights, vertical 9:16 cinematic background, high-budget semi-realistic 3D anime realism, crisp 4K detail, no people, no watermark.
+
+--- [13] LOC_RUANG_DISIPLIN.png (Rasio 9:16 Vertikal) ---
+Formal university committee office room with dark walnut wood paneling, large conference desk covered with neatly stacked student files, tall arched window with venetian blinds casting dramatic daylight streaks, serious academic atmosphere, vertical 9:16 cinematic background, high-budget semi-realistic 3D anime realism, crisp 4K detail, no people, no watermark.
+
+--- [14] LOC_RUANG_PERS.png (Rasio 9:16 Vertikal) ---
+Cozy university student press club room filled with corkboards pinned with campus photos, computer monitors, stacked newspapers, camera equipment on shelves, warm afternoon light streaming through windows, vertical 9:16 cinematic background, high-budget semi-realistic 3D anime realism, crisp 4K detail, no people, no watermark.

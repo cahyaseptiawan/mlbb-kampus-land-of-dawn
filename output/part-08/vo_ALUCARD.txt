@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: ALUCARD (PART-08) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[04] (SCENE 2: TWIST PINTAR — FLASHDISK UMPAN (`0:16 – 1:05`))
+     Arahan Emosi : tersenyum santai penuh percaya diri
+     Teks VO      : Santai, Chou. Aku udah jadi Ketua Pers Kampus tiga tahun—masa nggak kepikiran soal perampokan? Yang mereka curi barusan cuma **flashdisk kosong buat umpan**.
+
+[06] (SCENE 2: TWIST PINTAR — FLASHDISK UMPAN (`0:16 – 1:05`))
+     Arahan Emosi : mengangguk mantap
+     Teks VO      : Tersimpan aman di tiga server cloud. Biarkan saja Alice tidur nyenyak malam ini... biar besok kejutannya makin terasa.

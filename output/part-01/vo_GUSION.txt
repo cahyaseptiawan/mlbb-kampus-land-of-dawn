@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: GUSION (PART-01) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — TABRAKAN & TANTANGAN (`0:00 – 0:09`))
+     Arahan Emosi : dingin, meremehkan
+     Teks VO      : Kalau nggak sanggup ganti rugi, lain kali jalan pakai mata.
+
+[07] (SCENE 3: ESKALASI — TABRAKAN & PENGHINAAN UANG (`0:45 – 1:30`))
+     Arahan Emosi : hela napas sarkastik
+     Teks VO      : Serius? Pagi-pagi udah ada aja yang cari perhatian.
+
+[09] (SCENE 3: ESKALASI — TABRAKAN & PENGHINAAN UANG (`0:45 – 1:30`))
+     Arahan Emosi : senyum miring, melirik kartu beasiswa Lesley
+     Teks VO      : Oh... anak beasiswa. Pantesan buru-buru banget. Udah, ambil uang ini. Beli kamera baru yang lebih layak.
+
+[12] (SCENE 4: MUNCULNYA CHOU & NAMA "PAXLEY" (`1:30 – 1:56`))
+     Arahan Emosi : dingin, berjalan pergi
+     Teks VO      : Buang-buang waktu.

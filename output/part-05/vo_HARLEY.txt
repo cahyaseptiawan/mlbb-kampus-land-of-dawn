@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: HARLEY (PART-05) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[11] (SCENE 4: CLIFFHANGER — TAGIHAN 150 JUTA! (`1:52 – 2:25`))
+     Arahan Emosi : suara bergetar cemas
+     Teks VO      : Kak... tadi ada kurir kampus datang ke kos. Katanya karena beasiswa Kakak lagi dibekukan... kita dikasih surat ini.
+
+[13] (SCENE 4: CLIFFHANGER — TAGIHAN 150 JUTA! (`1:52 – 2:25`))
+     Arahan Emosi : mata berkaca-kaca
+     Teks VO      : Kak... uang tabungan kita nggak sampai dua juta. Apa... apa Harley berhenti sekolah aja biar bisa kerja bantu Kakak?

@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: GUSION (PART-03) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — CURIGA PADA NAMA PAXLEY (`0:00 – 0:10`))
+     Arahan Emosi : mendengus pendek, dingin
+     Teks VO      : Kalau aku mau menyingkirkanmu, aku nggak perlu repot-repot main di belakang layar.
+
+[03] (SCENE 2: FAKTA JAM 06.45 PAGI (`0:10 – 0:55`))
+     Arahan Emosi : serius, nada rendah
+     Teks VO      : Pagi tadi jam enam empat lima, aku lihat sendiri ketua panitia ospek keluar terburu-buru dari ruang administrasi sambil membawa map beasiswa. Padahal ruang itu baru boleh dibuka jam tujuh.
+
+[04] (SCENE 2: FAKTA JAM 06.45 PAGI (`0:10 – 0:55`))
+     Arahan Emosi : berbalik pergi, suara sedikit melembut
+     Teks VO      : Kalau kamu memang nggak bersalah... **buktikan**. Jangan cuma jago marah-marah di koridor.

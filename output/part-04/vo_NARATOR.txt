@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: NARATOR (PART-04) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — TERKUNCI DI GUDANG GELAP (`0:00 – 0:09`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : cepat, menegangkan
+     Teks VO      : Lima menit menuju batas waktu klarifikasi—dan seseorang baru saja mengunci Lesley di gudang paling ujung kampus!
+
+[04] (SCENE 2: KONTEKS & JEBAKAN SENIOR (`0:09 – 1:10`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : tegas
+     Teks VO      : Namun baru dua langkah keluar ruang Pers, jebakan kedua sudah menunggu.
+
+[10] (SCENE 3: THE TURN — MIYA CURIGA & GUSION MEMBUKA PINTU (`1:10 – 1:55`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : menaikkan tensi
+     Teks VO      : Chou berlari sekuat tenaga—tapi seseorang yang tak terduga ternyata sudah lebih dulu berada di depan pintu gudang.
+
+[17] (SCENE 4: CLIFFHANGER — KARDUS "PROYEK VANCE" (`1:55 – 2:20`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : tegang, memotong
+     Teks VO      : Bukti lima tahun lalu ada tepat di depan mata Lesley... akankah mereka ketahuan sebelum sempat membukanya?!

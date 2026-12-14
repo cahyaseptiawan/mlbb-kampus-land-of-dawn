@@ -1,0 +1,8 @@
+=== FILE VO TERPISAH: SENIOR_PANITIA (PART-07) ===
+Total Baris: 1
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — WAJAH ASLI ALICE (`0:00 – 0:16`))
+     Arahan Emosi : gemetar panik
+     Teks VO      : Maaf, Bu! Saya sudah suruh orang mengawasi ketua Pers Kampus itu. Malam ini flashdisk buktinya pasti kami ambil!

@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: NARATOR (PART-02) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — PENGHINAAN DI DEPAN AULA (`0:00 – 0:12`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : tajam, cepat
+     Teks VO      : Seketika, seribu pasang mata menatap tajam ke arah Lesley. Bagi anak konglomerat di ruangan ini, anak beasiswa yang dituduh curang adalah tontonan paling memalukan.
+
+[07] (SCENE 2: ESKALASI — PERLAWANAN LESLEY & TIPU DAYA ALICE (`0:12 – 1:12`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : mencekam
+     Teks VO      : Chou langsung terdiam kaku. Di bawah senyum manis Wakil Rektor Alice, satu kalimat saja cukup untuk menghancurkan masa depan siapa pun di ruangan itu.
+
+[11] (SCENE 3: THE TURN — INTERVENSI PAK TIGREAL & MIYA (`1:12 – 1:55`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : membangun harapan
+     Teks VO      : Untuk pertama kalinya, tameng kekuasaan Alice tertahan. Namun waktu tiga hari... sangat singkat untuk melawan seseorang yang memegang kendali di dalam kampus.
+
+[16] (SCENE 4: CLIFFHANGER — HADANGAN GUSION DI KORIDOR SEPI (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : misterius, menggantung
+     Teks VO      : Bantuan dari musuh sendiri... atau justru jebakan baru dari Keluarga Paxley?!

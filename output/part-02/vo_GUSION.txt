@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: GUSION (PART-02) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[13] (SCENE 4: CLIFFHANGER — HADANGAN GUSION DI KORIDOR SEPI (`1:55 – 2:25`))
+     Arahan Emosi : dingin tapi jelas, tanpa basa-basi
+     Teks VO      : Nih. Ambil.
+
+[15] (SCENE 4: CLIFFHANGER — HADANGAN GUSION DI KORIDOR SEPI (`1:55 – 2:25`))
+     Arahan Emosi : melirik tajam, suara rendah
+     Teks VO      : Catatan jam akses ruang administrasi pagi tadi. Jangan salah paham—aku nggak peduli sama urusanmu. Aku cuma **benci melihat permainan kotor** di kampus keluargaku sendiri.

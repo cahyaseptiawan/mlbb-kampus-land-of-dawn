@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: GUSION (PART-10) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[05] (SCENE 2: PERAYAAN HANGAT GENG KAMPUS (`0:25 – 1:00`))
+     Arahan Emosi : sedikit salah tingkah, cepat mengalihkan
+     Teks VO      : Berisik kamu, Chou. Aku cuma meluruskan bukti. Nih, Les, makan dulu—dari pagi kamu belum makan kan?
+
+[12] (SCENE 4: CLIFFHANGER ARC 2 — DATANGNYA GUINEVERE! (`1:52 – 2:30`))
+     Arahan Emosi : dingin, kesal di telepon
+     Teks VO      : Guinevere? Ngapain kamu telepon malam-malam?

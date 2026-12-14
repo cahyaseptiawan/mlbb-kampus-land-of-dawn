@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-03) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — CURIGA PADA NAMA PAXLEY (`0:00 – 0:10`))
+     Arahan Emosi : tajam, penuh curiga
+     Teks VO      : Kenapa kamu tiba-tiba kasih aku ini? Jangan-jangan ini cuma jebakan baru dari **Keluarga Paxley** buat menyingkirkanku lebih cepat?!
+
+[08] (SCENE 3: THE TURN — MARKAS PERS KAMPUS & ALUCARD (`0:55 – 1:55`))
+     Arahan Emosi : tegas, meletakkan foto lama di meja
+     Teks VO      : Ini bukan cuma soal ospek, Kak. Lima tahun lalu, ayah saya bekerja sebagai auditor di proyek gedung ini sebelum tewas kecelakaan. Dan hari ini, ada seseorang di kampus ini yang panik melihat nama **Vance** masuk kembali ke sini.
+
+[15] (SCENE 4: CLIFFHANGER — REKAMAN CCTV YANG DIHAPUS! (`1:55 – 2:25`))
+     Arahan Emosi : berbisik dingin penuh amarah
+     Teks VO      : ...**Ibu Alice**.

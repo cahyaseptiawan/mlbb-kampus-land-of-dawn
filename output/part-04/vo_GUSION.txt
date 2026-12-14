@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: GUSION (PART-04) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[11] (SCENE 3: THE TURN — MIYA CURIGA & GUSION MEMBUKA PINTU (`1:10 – 1:55`))
+     Arahan Emosi : membuka pintu, nada datar menyindir
+     Teks VO      : Baru dua jam kita nggak ketemu, kamu udah masuk perangkap lagi? Hebat banget bakatmu cari masalah.
+
+[13] (SCENE 4: CLIFFHANGER — KARDUS "PROYEK VANCE" (`1:55 – 2:20`))
+     Arahan Emosi : singkat
+     Teks VO      : Ayo keluar sebelum kamu telat menghadap Pak Tigreal.
+
+[16] (SCENE 4: CLIFFHANGER — KARDUS "PROYEK VANCE" (`1:55 – 2:20`))
+     Arahan Emosi : menoleh tajam ke luar koridor, suara mendesak
+     Teks VO      : Gawat—satpam kampus datang ke sini! Cepat!

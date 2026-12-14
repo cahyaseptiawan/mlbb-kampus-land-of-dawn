@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: GUSION (PART-09) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[04] (SCENE 2: MASUKNYA GUSION, ALUCARD & CHOU (`0:16 – 0:55`))
+     Arahan Emosi : lantang, menatap lurus ke meja juri
+     Teks VO      : Maaf telat, Pak Tigreal! Saya membawa **salinan berkas verifikasi asli Lesley Vance** langsung dari arsip sekolah asalnya—berbeda jauh dari berkas palsu yang dituduhkan panitia!
+
+[13] (SCENE 4: CLIFFHANGER — PANGGILAN DINGIN AAMON (`1:55 – 2:25`))
+     Arahan Emosi : langsung maju menahan tegang
+     Teks VO      : Kak! Urusan sidang udah selesai, apa lagi yang mau kamu bicarakan sama dia?!

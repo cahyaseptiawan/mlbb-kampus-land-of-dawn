@@ -1,0 +1,24 @@
+=== FILE VO TERPISAH: LESLEY (PART-04) ===
+Total Baris: 5
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — TERKUNCI DI GUDANG GELAP (`0:00 – 0:09`))
+     Arahan Emosi : panik, menggedor pintu
+     Teks VO      : Hei! Buka pintunya! Siapa di luar?! Aku ada jadwal klarifikasi sama Pak Tigreal lima menit lagi!
+
+[06] (SCENE 2: KONTEKS & JEBAKAN SENIOR (`0:09 – 1:10`))
+     Arahan Emosi : tajam
+     Teks VO      : Kenapa formulir klarifikasi ditaruh di gudang belakang?
+
+[12] (SCENE 3: THE TURN — MIYA CURIGA & GUSION MEMBUKA PINTU (`1:10 – 1:55`))
+     Arahan Emosi : terkejut, napas lega
+     Teks VO      : Gusion?! Kamu yang buka pintunya?
+
+[14] (SCENE 4: CLIFFHANGER — KARDUS "PROYEK VANCE" (`1:55 – 2:20`))
+     Arahan Emosi : terhenti mendadak, suara bergetar syok
+     Teks VO      : Tunggu... Gusion! Lihat kardus di sudut rak itu!
+
+[15] (SCENE 4: CLIFFHANGER — KARDUS "PROYEK VANCE" (`1:55 – 2:20`)) [EFEK: LIGHT REVERB / SUARA HATI - MULUT TERTUTUP]
+     Arahan Emosi : echo tipis, napas tercekat
+     Teks VO      : Arsip Auditor Lima Tahun Lalu... **Vance**! Itu... berkas kerja terakhir Ayah sebelum kecelakaan!

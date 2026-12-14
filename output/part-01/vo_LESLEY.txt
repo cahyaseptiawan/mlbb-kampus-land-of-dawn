@@ -1,0 +1,32 @@
+=== FILE VO TERPISAH: LESLEY (PART-01) ===
+Total Baris: 7
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — TABRAKAN & TANTANGAN (`0:00 – 0:09`))
+     Arahan Emosi : tajam, tegas
+     Teks VO      : Dan kalau punya uang sebanyak itu... tolong beli sedikit sopan santun.
+
+[04] (SCENE 2: KONTEKS KILAT — GERBANG & MISI LESLEY (`0:09 – 0:45`)) [EFEK: LIGHT REVERB / SUARA HATI - MULUT TERTUTUP]
+     Arahan Emosi : efek echo tipis, lembut namun bertekad
+     Teks VO      : Tenang aja, Harley... Kakak pasti jaga beasiswa ini. Ayah... akhirnya aku sampai di tempat terakhir Ayah bekerja sebelum kecelakaan lima tahun lalu. Aku janji, aku akan cari tahu apa yang sebenarnya disembunyikan kampus ini.
+
+[06] (SCENE 3: ESKALASI — TABRAKAN & PENGHINAAN UANG (`0:45 – 1:30`))
+     Arahan Emosi : panik, buru-buru
+     Teks VO      : Aduh! Maaf, aku beneran nggak sengaja—kameraku!
+
+[08] (SCENE 3: ESKALASI — TABRAKAN & PENGHINAAN UANG (`0:45 – 1:30`))
+     Arahan Emosi : mengernyit kesal
+     Teks VO      : Cari perhatian? Aku kan udah minta maaf! Lagi pula kamu juga jalan sambil nggak lihat depan.
+
+[10] (SCENE 3: ESKALASI — TABRAKAN & PENGHINAAN UANG (`0:45 – 1:30`))
+     Arahan Emosi : menepis tegas, suara bergetar marah
+     Teks VO      : Simpan uangmu! Kamera ini peninggalan ayahku—nggak semua hal di dunia ini bisa kamu beli pakai isi dompetmu!
+
+[14] (SCENE 4: MUNCULNYA CHOU & NAMA "PAXLEY" (`1:30 – 1:56`))
+     Arahan Emosi : tertegun, suara pelan tajam
+     Teks VO      : Tunggu... tadi kamu bilang nama belakangnya... **Paxley**?
+
+[17] (SCENE 5: THE TURN & CLIFFHANGER — AULA OSPEK (`1:56 – 2:20`)) [EFEK: LIGHT REVERB / SUARA HATI - MULUT TERTUTUP]
+     Arahan Emosi : echo tipis, napas tertahan syok
+     Teks VO      : Pin pedang perak itu... sama persis dengan foto terakhir Ayah sebelum kecelakaan!

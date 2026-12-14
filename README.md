@@ -13,6 +13,18 @@ Repositori produksi resmi untuk serial drama pendek vertikal (`9:16`) bertema **
 
 ---
 
+## Master Character Reference Gallery (Live-Action C-Drama — Batch 1)
+
+| Karakter | Peran | Master Turnaround Sheet (Locked) |
+| :--- | :--- | :--- |
+| **Lesley Vance** | Mahasiswi Beasiswa | ![Lesley](assets/characters/CHAR_LESLEY_REF.png) |
+| **Gusion Paxley** | Putra Pewaris Yayasan | ![Gusion](assets/characters/CHAR_GUSION_REF.png) |
+| **Chou** | Sahabat / Anak Beasiswa Olahraga | ![Chou](assets/characters/CHAR_CHOU_REF.png) |
+| **Aamon Paxley** | Ketua Yayasan (Pin Pedang Perak) | ![Aamon](assets/characters/CHAR_AAMON_REF.png) |
+| **Alice** | Wakil Rektor (Antagonis Utama) | ![Alice](assets/characters/CHAR_ALICE_REF.png) |
+
+---
+
 ## Struktur Repositori
 
 ```text

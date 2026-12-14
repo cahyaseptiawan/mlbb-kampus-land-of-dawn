@@ -41,6 +41,8 @@
 ### SHOT 01 — Kamera Jatuh & Kopi Tumpah
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S01_01_camera_drop.png`
+
+![S01_01_camera_drop](- **Start Frame:** `frames/S01_01_camera_drop.png`)
 - **VO / Teks:** SFX *BRAK!* kamera jatuh + transisi masuk suara Gusion
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -50,6 +52,8 @@ A vertical 9:16 portrait live-action film shot starting seamlessly from the firs
 ### SHOT 02 — Gusion Menatap Dingin (Noda Kopi)
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S01_02_gusion_cold.png` *(Opsional Ingredient: `ING_GUSION_FRONT.png`)*
+
+![S01_02_gusion_cold.png` *(Opsional Ingredient: `ING_GUSION_FRONT](- **Start Frame:** `frames/S01_02_gusion_cold.png` *(Opsional Ingredient: `ING_GUSION_FRONT.png`)*)
 - **VO / Dialog (`[VO: GUSION]`):** *"Kalau nggak sanggup ganti rugi, lain kali jalan pakai mata."*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -59,6 +63,8 @@ A vertical 9:16 portrait live-action shot starting strictly from the first refer
 ### SHOT 03 — Lesley Membalas Tajam
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S01_03_lesley_glare.png` *(Opsional Ingredient: `ING_LESLEY_FRONT.png`)*
+
+![S01_03_lesley_glare.png` *(Opsional Ingredient: `ING_LESLEY_FRONT](- **Start Frame:** `frames/S01_03_lesley_glare.png` *(Opsional Ingredient: `ING_LESLEY_FRONT.png`)*)
 - **VO / Dialog (`[VO: LESLEY]`):** *"Dan kalau punya uang sebanyak itu... tolong beli sedikit sopan santun."*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -72,6 +78,8 @@ A vertical 9:16 portrait live-action shot starting strictly from the first refer
 ### SHOT 04 — Lesley di Gerbang Universitas Land of Dawn
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S02_01_lesley_gate.png`
+
+![S02_01_lesley_gate](- **Start Frame:** `frames/S02_01_lesley_gate.png`)
 - **VO (`[VO: NARATOR]` — MULUT KARAKTER TERTUTUP!):** *"Tiga puluh menit sebelumnya... ini adalah Universitas Land of Dawn. Kampus paling bergengsi yang biasanya hanya diisi anak-anak konglomerat. Dan gadis ini adalah Lesley Vance, satu dari sedikit mahasiswa yang masuk lewat jalur beasiswa penuh."*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -81,6 +89,8 @@ A vertical 9:16 portrait live-action shot starting strictly from the first refer
 ### SHOT 05 — Insert Layar HP Pesan dari Harley
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S02_02_harley_chat_phone.png`
+
+![S02_02_harley_chat_phone](- **Start Frame:** `frames/S02_02_harley_chat_phone.png`)
 - **VO (`[VO: LESLEY (BATIN)]` — efek echo tipis):** *"Tenang aja, Harley... Kakak pasti jaga beasiswa ini."*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -90,6 +100,8 @@ A vertical 9:16 portrait live-action close-up insert shot starting strictly from
 ### SHOT 06 — Lesley Mendongak Menatap Gedung Kampus (Misi Ayah)
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S02_03_lesley_look_up.png`
+
+![S02_03_lesley_look_up](- **Start Frame:** `frames/S02_03_lesley_look_up.png`)
 - **VO (`[VO: LESLEY (BATIN)]` — MULUT TERTUTUP!):** *"Ayah... akhirnya aku sampai di tempat terakhir Ayah bekerja sebelum kecelakaan lima tahun lalu. Aku janji, aku akan cari tahu apa yang sebenarnya disembunyikan kampus ini."*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -103,6 +115,8 @@ A vertical 9:16 portrait live-action close-up starting strictly from the first r
 ### SHOT 07 — Lesley Panik Memungut Kamera Jatuh
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S03_01_lesley_panic_camera.png`
+
+![S03_01_lesley_panic_camera](- **Start Frame:** `frames/S03_01_lesley_panic_camera.png`)
 - **VO (`[VO: LESLEY]`):** *"Aduh! Maaf, aku beneran nggak sengaja... kameraku!"*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -112,6 +126,8 @@ A vertical 9:16 portrait live-action medium shot starting strictly from the firs
 ### SHOT 08 — Gusion Menyindir Sarkastik
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S01_02_gusion_cold.png`
+
+![S01_02_gusion_cold](- **Start Frame:** `frames/S01_02_gusion_cold.png`)
 - **VO (`[VO: GUSION]`):** *"Serius? Pagi-pagi udah ada aja yang cari perhatian."*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -121,6 +137,8 @@ A vertical 9:16 portrait live-action medium close-up starting strictly from the 
 ### SHOT 09 — Gusion Menyodorkan Kipas Uang Kertas
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S03_03_gusion_money.png`
+
+![S03_03_gusion_money](- **Start Frame:** `frames/S03_03_gusion_money.png`)
 - **VO (`[VO: GUSION]`):** *"Oh... anak beasiswa. Pantesan buru-buru banget. Udah, ambil uang ini. Beli kamera baru yang lebih layak."*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -130,6 +148,8 @@ A vertical 9:16 portrait live-action medium close-up starting strictly from the 
 ### SHOT 10 — Lesley Membentak Tegas (Harga Diri)
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S01_03_lesley_glare.png`
+
+![S01_03_lesley_glare](- **Start Frame:** `frames/S01_03_lesley_glare.png`)
 - **VO (`[VO: LESLEY]`):** *"Simpan uangmu! Kamera ini peninggalan ayahku... nggak semua hal di dunia ini bisa kamu beli pakai isi dompetmu!"*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -139,6 +159,8 @@ A vertical 9:16 portrait live-action close-up starting strictly from the first r
 ### SHOT 11 — Reaksi Terdiam Kaget Gusion
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S03_05_gusion_surprised.png`
+
+![S03_05_gusion_surprised](- **Start Frame:** `frames/S03_05_gusion_surprised.png`)
 - **VO:** *(Jeda hening 2,5 detik — ekspresi mata berbicara!)*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -152,6 +174,8 @@ A vertical 9:16 portrait live-action tight close-up starting strictly from the f
 ### SHOT 12 — Chou Masuk Ceria Melerai Suasana
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S04_01_chou_enter.png` *(Opsional Ingredient: `ING_CHOU_FRONT.png`)*
+
+![S04_01_chou_enter.png` *(Opsional Ingredient: `ING_CHOU_FRONT](- **Start Frame:** `frames/S04_01_chou_enter.png` *(Opsional Ingredient: `ING_CHOU_FRONT.png`)*)
 - **VO (`[VO: CHOU]`):** *"Waduh, waduh, santai dong Bro! Baru hari pertama ospek masa udah mau duel? ... Kenalin, aku Chou, sama-sama kaum beasiswa!"*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -161,6 +185,8 @@ A vertical 9:16 portrait live-action medium close-up starting strictly from the 
 ### SHOT 13 — Lesley Tertegun Syok Mendengar Nama "Paxley"
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S04_02_lesley_shock_paxley.png`
+
+![S04_02_lesley_shock_paxley](- **Start Frame:** `frames/S04_02_lesley_shock_paxley.png`)
 - **VO (`[VO: LESLEY]`):** *"Tunggu... tadi kamu bilang nama belakangnya... Paxley?"*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -174,6 +200,8 @@ A vertical 9:16 portrait live-action tight close-up starting strictly from the f
 ### SHOT 14 — Aamon Berwibawa di Podium Aula Besar
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S05_01_aamon_podium.png` *(Opsional Ingredient: `ING_AAMON_FRONT.png`)*
+
+![S05_01_aamon_podium.png` *(Opsional Ingredient: `ING_AAMON_FRONT](- **Start Frame:** `frames/S05_01_aamon_podium.png` *(Opsional Ingredient: `ING_AAMON_FRONT.png`)*)
 - **VO (`[VO: AAMON]` — PA Hall Reverb):** *"Selamat datang di Universitas Land of Dawn. Sebagai Ketua Yayasan Paxley, saya pastikan kampus ini hanya menerima mahasiswa terbaik."*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -183,6 +211,8 @@ A vertical 9:16 portrait live-action subtle low-angle medium close-up starting s
 ### SHOT 15 — Makro Pin Pedang Perak Aamon
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S05_02_pin_insert.png`
+
+![S05_02_pin_insert](- **Start Frame:** `frames/S05_02_pin_insert.png`)
 - **VO (`[VO: LESLEY (BATIN)]` + SFX Detak Jantung):** *"Pin pedang perak itu... sama persis dengan foto terakhir Ayah sebelum kecelakaan!"*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -192,6 +222,8 @@ A vertical 9:16 portrait live-action extreme macro close-up starting strictly fr
 ### SHOT 16 — Senior Panitia Ospek Mengumumkan Pembekuan Beasiswa
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S05_03_senior_panitia_mic.png`
+
+![S05_03_senior_panitia_mic](- **Start Frame:** `frames/S05_03_senior_panitia_mic.png`)
 - **VO (`[VO: SENIOR PANITIA]` — PA Hall Reverb):** *"Perhatian! Sebelum acara dimulai, untuk mahasiswa baru bernama Lesley Vance, harap segera maju ke depan. Berkas beasiswamu... resmi dibekukan hari ini!"*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -201,6 +233,8 @@ A vertical 9:16 portrait live-action medium close-up starting strictly from the 
 ### SHOT 17 — Lesley Syok di Kursi Aula
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S05_04_lesley_shock_aula.png`
+
+![S05_04_lesley_shock_aula](- **Start Frame:** `frames/S05_04_lesley_shock_aula.png`)
 - **VO:** *(Penekanan kalimat *"resmi dibekukan hari ini!"* + reaksi syok Lesley)*
 - **Prompt Google Flow (Copy-Paste):**
 ```text
@@ -210,6 +244,8 @@ A vertical 9:16 portrait live-action tight medium close-up starting strictly fro
 ### SHOT 18 — Senyum Licik Alice (CLIFFHANGER!)
 - **Mode Google Flow:** `Frames to Video` (9:16 Portrait)
 - **Start Frame:** `google-flow/part-01/frames/S05_05_alice_smirk.png` *(Opsional Ingredient: `ING_ALICE_FRONT.png`)*
+
+![S05_05_alice_smirk.png` *(Opsional Ingredient: `ING_ALICE_FRONT](- **Start Frame:** `frames/S05_05_alice_smirk.png` *(Opsional Ingredient: `ING_ALICE_FRONT.png`)*)
 - **VO (`[VO: NARATOR]` — MULUT TERTUTUP!):** *"Baru satu jam menginjak kampus ini... siapa yang menjebak Lesley?!"* → **CUT TO BLACK: BERSAMBUNG KE PART 2...**
 - **Prompt Google Flow (Copy-Paste):**
 ```text

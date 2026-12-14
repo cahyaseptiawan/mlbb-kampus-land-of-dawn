@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: GUSION (PART-20) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — KARTU HITAM DI ATAS MEJA! (`0:00 – 0:25`))
+     Arahan Emosi : tersenyum tipis tenang pada Lesley, lalu meletakkan kartu hitam di meja
+     Teks VO      : Dengar baik-baik, Kak Aamon. Selama ini aku hidup seperti burung dalam sangkar emas cuma karena nama belakang ini. **Ambil kembali semua rekening, mobil, dan warisan Paxley.** Mulai malam ini... aku tidak butuh satu sen pun dari kalian!
+
+[07] (SCENE 3: SENYUM HANGAT DI LUAR GEDUNG (`1:25 – 1:55`))
+     Arahan Emosi : tersenyum hangat, nada santai menggoda
+     Teks VO      : Tenang aja, mulai besok aku melamar kerja paruh waktu di kafe dekat kampus. Paling nggak... sekarang aku sama kamu resmi jadi **kaum pejuang kosan**, kan? Nggak ada lagi batas kasta di antara kita.

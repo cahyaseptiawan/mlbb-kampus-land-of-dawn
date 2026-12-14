@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: GUINEVERE (PART-14) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 2: ESKALASI — SINDIRAN GUINEVERE (`0:18 – 1:15`))
+     Arahan Emosi : pura-pura kaget dengan nada manis beracun
+     Teks VO      : Ya ampun! Kenapa karya kalian bisa berantakan begini sih? Padahal penjurian mulai lima puluh menit lagi loh. Sayang sekali... kalau tidak tampil, nilai semester kalian otomatis **nol**, kan?
+
+[05] (SCENE 2: ESKALASI — SINDIRAN GUINEVERE (`0:18 – 1:15`))
+     Arahan Emosi : mengangkat dagu angkuh
+     Teks VO      : Hati-hati kalau bicara tanpa bukti! Selamat menikmati kekalahan kalian ya, anak beasiswa.
+
+[12] (SCENE 4: CLIFFHANGER — DETIK TERAKHIR SEBELUM DISKUALIFIKASI! (`1:58 – 2:25`))
+     Arahan Emosi : berbisik puas di kursinya
+     Teks VO      : Tiga... dua... satu. Selesai sudah riwayatmu, Lesley.

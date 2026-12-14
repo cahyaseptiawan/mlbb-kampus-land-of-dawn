@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: NARATOR (PART-13) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[07] (SCENE 2: MUNCULNYA ODETTE YANG RAMAH (`0:25 – 1:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : hangat
+     Teks VO      : Di tengah kampus penuh gengsi, Lesley ternyata masih menemukan sekutu tak terduga dari lingkaran bangsawan sendiri.
+
+[13] (SCENE 4: CLIFFHANGER — BISIKAN IBLIS ALICE PADA GUINEVERE (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : tegang!
+     Teks VO      : Guinevere akhirnya masuk ke dalam perangkap Alice! Malam ini... karya kerja keras Lesley dan Gusion dalam bahaya besar!

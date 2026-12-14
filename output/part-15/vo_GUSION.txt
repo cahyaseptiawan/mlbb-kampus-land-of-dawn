@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: GUSION (PART-15) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[04] (SCENE 2: THE TURN — PRESENTASI YANG MEMUKAU SEISI AULA (`0:18 – 1:35`))
+     Arahan Emosi : melanjutkan di mikrofon samping, mantap
+     Teks VO      : Dan setiap ruang publik dalam desain ini kami dedikasikan agar tidak ada lagi batas antara mahasiswa elit dan mahasiswa beasiswa.
+
+[09] (SCENE 4: CLIFFHANGER — HUJAN DERAS & MENGANTAR PULANG (`2:00 – 2:25`))
+     Arahan Emosi : lembut, sedikit menggoda
+     Teks VO      : Pemenang juara satu masa pulang hujan-hujanan naik bus? Masuk mobilku—aku antar kamu pulang.
+
+[11] (SCENE 4: CLIFFHANGER — HUJAN DERAS & MENGANTAR PULANG (`2:00 – 2:25`))
+     Arahan Emosi : tersenyum hangat, memiringkan payung ke arah Lesley
+     Teks VO      : Kalau mobilnya nggak muat, ya kita jalan kaki pakai payung ini. Ayo—sekalian aku mau lihat adikmu yang katanya jago banget itu.

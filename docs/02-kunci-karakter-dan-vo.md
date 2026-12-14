@@ -147,6 +147,30 @@ GLOBAL STYLE LOCK (LIVE-ACTION C-DRAMA):
   Tigreal, 43-year-old broad-shouldered authoritative male professor with neat short brown hair, neatly trimmed short beard, firm honest eyes, wearing a crisp white dress shirt, dark brown tweed vest, navy tie, and carrying a leather clipboard
   ```
 
+### J. GUINEVERE BAROQUE *(Arc 2 — Tunangan Resmi Gusion)*
+- **Kode Aset:** `CHAR_GUINEVERE_REF.png`
+- **Ciri Wajib:** Rambut pirang kemerahan (*strawberry-blonde*) panjang bergelombang rapi, mata hijau zamrud tajam, blazer tweed mewah pink mawar beraksen emas di atas blus sutra putih, kalung mutiara elegan.
+- **Visual Anchor (Salin Persis):**
+  ```text
+  Guinevere, 20-year-old aristocratic East Asian female university student with long voluminous wavy strawberry-blonde dyed hair, striking emerald-green eyes, elegant poised expression, wearing a luxury rose-pink and gold-trimmed designer tweed jacket over a white silk blouse, pleated cream skirt, and a delicate pearl necklace
+  ```
+
+### K. LANCELOT BAROQUE *(Arc 2 — Kakak Guinevere, Seleb Kampus Bangsawan)*
+- **Kode Aset:** `CHAR_LANCELOT_REF.png`
+- **Ciri Wajib:** Rambut pirang emas agak panjang bergelombang elegan diikat sebagian, wajah tampan aristokrat, kemeja sutra putih kerah terbuka sedikit di bawah jaket jas biru kerajaan berhias bros perak.
+- **Visual Anchor (Salin Persis):**
+  ```text
+  Lancelot, 22-year-old flamboyant handsome aristocratic East Asian male senior student with shoulder-length wavy golden-blonde dyed hair styled half-up, charismatic sharp blue eyes, wearing a tailored royal-blue designer blazer over a crisp white silk collared shirt with a small silver lapel brooch
+  ```
+
+### L. ODETTE *(Arc 2 — Pacar Lancelot, Mahasiswi Seni Musik yang Ramah)*
+- **Kode Aset:** `CHAR_ODETTE_REF.png`
+- **Ciri Wajib:** Rambut coklat keemasan panjang lembut bergelombang dengan jepit mutiara putih di sisi kiri, mata biru lembut ramah, gaun kasual/cardigan putih-biru langit anggun.
+- **Visual Anchor (Salin Persis):**
+  ```text
+  Odette, 21-year-old gentle graceful East Asian female music major with long flowing soft golden-brown hair pinned on one side with a white pearl hairpin, warm kind eyes, wearing an elegant soft sky-blue cashmere cardigan over a cream knee-length dress
+  ```
+
 ---
 
 ## 4. Kunci Lokasi Kampus (Location Lock Prompts)

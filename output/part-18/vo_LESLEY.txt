@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-18) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 1: HOOK — PESONA LESLEY DI MALAM GALA (`0:00 – 0:25`))
+     Arahan Emosi : tersenyum tipis agak malu
+     Teks VO      : Jangan salah paham, aku di sini kerja jadi fotografer resmi. Lagipula... gaun ini dipinjamkan Kak Odette.
+
+[05] (SCENE 2: ESKALASI — JEBAKAN ANGGUR MERAH! (`0:25 – 1:25`))
+     Arahan Emosi : kaget, cepat mengelap dengan tisu
+     Teks VO      : Aduh! Gaun Kak Odette—kenapa bisa tumpah?!
+
+[09] (SCENE 3: PENGHINAAN PUBLIK & FITNAH PENCURIAN (`1:25 – 2:00`))
+     Arahan Emosi : tajam, membelah suasana
+     Teks VO      : Berlutut?! Yang seharusnya malu itu kalian berdua! Gaun ini dipinjamkan langsung oleh pemilik aslinya—bukan curian! Dan pelayan yang menumpahkan anggur itu jelas-jelas disuruh olehmu, **Guinevere Baroque!**

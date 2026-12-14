@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: NARATOR (PART-18) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — PESONA LESLEY DI MALAM GALA (`0:00 – 0:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : memukau
+     Teks VO      : Malam Gala Keluarga Paxley dihadiri ratusan konglomerat terpandang. Namun tepat saat pintu ballroom terbuka—seluruh pandangan tertuju pada satu gadis.
+
+[04] (SCENE 2: ESKALASI — JEBAKAN ANGGUR MERAH! (`0:25 – 1:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : cepat, tegang
+     Teks VO      : Baru saja Gusion pergi sebentar menemui tamu dewan—jebakan Guinevere langsung meledak!
+
+[12] (SCENE 4: CLIFFHANGER — TAMPARAN YANG DITAHAN GUSION! (`2:00 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : klimaks panas!
+     Teks VO      : Seisi ballroom langsung membeku! Gusion Paxley akhirnya berdiri penuh di depan Lesley—menantang Guinevere, Alice, sekaligus seluruh keluarganya sendiri!

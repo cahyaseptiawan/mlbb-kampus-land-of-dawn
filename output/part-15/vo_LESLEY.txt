@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-15) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — EJEKAN TERAKHIR GUINEVERE (`0:00 – 0:18`))
+     Arahan Emosi : tenang, tersenyum tajam di mikrofon
+     Teks VO      : Seseorang memang *sangat rajin* menyiram cat hitam ke maket kertas kami semalam. Tapi untungnya, karya sejati tidak pernah mati cuma karena papan kertasnya dirusak. **Gusion—nyalakan layarnya!**
+
+[03] (SCENE 2: THE TURN — PRESENTASI YANG MEMUKAU SEISI AULA (`0:18 – 1:35`))
+     Arahan Emosi : tulus, berwibawa, menyentuh hati
+     Teks VO      : Kampus ini sering dianggap hanya milik orang-orang kaya. Lewat desain ruang terbuka karya Gusion dan foto-foto dokumenter ini, kami ingin membuktikan satu hal: **Universitas Land of Dawn dibangun oleh kerja keras semua orang—bukan hanya dari besarnya saldo rekening.**
+
+[10] (SCENE 4: CLIFFHANGER — HUJAN DERAS & MENGANTAR PULANG (`2:00 – 2:25`))
+     Arahan Emosi : sedikit salah tingkah
+     Teks VO      : Nggak usah, Gusion! Rumah kosku masuk gang sempit, mobil mewahmu nggak bakal muat.

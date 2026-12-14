@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: ALICE (PART-13) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[10] (SCENE 4: CLIFFHANGER — BISIKAN IBLIS ALICE PADA GUINEVERE (`1:55 – 2:25`))
+     Arahan Emosi : suara lembut menghasut seperti ular
+     Teks VO      : Kasihan sekali kamu, Nak Guinevere... sudah jauh-jauh pindah demi Gusion, eh Gusion malah lembur berdua di studio bersama anak beasiswa itu. Kalau proyek mereka menang besok, satu kampus bakal melupakan status tunanganmu.
+
+[12] (SCENE 4: CLIFFHANGER — BISIKAN IBLIS ALICE PADA GUINEVERE (`1:55 – 2:25`))
+     Arahan Emosi : menggeser kunci studio, tersenyum licik
+     Teks VO      : Ini kunci cadangan ruang studio lantai tiga. Jika besok pagi seluruh cetakan dan maket mereka *tidak sengaja rusak*... siapa lagi yang bisa mengalahkan timmu?

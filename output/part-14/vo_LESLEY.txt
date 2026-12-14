@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-14) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — SABOTASE CAT HITAM! (`0:00 – 0:18`))
+     Arahan Emosi : tercekat, syok berat
+     Teks VO      : Nggak mungkin... semua hasil cetakan dan maket yang kita kerjakan seminggu penuh... **hancur disiram cat hitam?!**
+
+[06] (SCENE 2: ESKALASI — SINDIRAN GUINEVERE (`0:18 – 1:15`))
+     Arahan Emosi : berbisik dingin melihat pintu
+     Teks VO      : Chou... nggak ada waktu debat. Kalau nilai ini nol, beasiswaku bisa gugur lagi!
+
+[08] (SCENE 3: THE TURN — CADANGAN JENIUS GUSION (`1:15 – 1:58`))
+     Arahan Emosi : terkejut lega
+     Teks VO      : Serius, Gusion?! Tapi kita nggak sempat cetak ulang maket fisik dalam tiga puluh menit!

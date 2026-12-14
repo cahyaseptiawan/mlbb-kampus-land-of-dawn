@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LANCELOT (PART-12) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — INTERVENSI LANCELOT BAROQUE (`0:00 – 0:22`))
+     Arahan Emosi : karismatik, agak dramatis
+     Teks VO      : Pak Tigreal yang terhormat! Keluarga Baroque siap menyumbang dua laboratorium seni baru bulan ini—asal daftar tim proyek direvisi sedikit. Pasangkan adikku Guinevere dengan Gusion, dan pindahkan mahasiswi bernama Lesley itu ke tim lain.
+
+[05] (SCENE 2: LANCELOT MENGUJI LESLEY DI KORIDOR (`0:22 – 1:25`))
+     Arahan Emosi : penasaran, menatap tajam
+     Teks VO      : Jadi kamu Lesley Vance? Jujur saja—kamu sengaja mendekati Gusion supaya bisa naik kasta, atau memang punya nyali sebesar itu melawan keluarga kami?
+
+[07] (SCENE 2: LANCELOT MENGUJI LESLEY DI KORIDOR (`0:22 – 1:25`))
+     Arahan Emosi : terdiam sedetik lalu tertawa ringan kagum
+     Teks VO      : Hahaha! Tajam sekali lidahnya! Guinevere, sepertinya lawanmu kali ini bukan orang sembarangan. Menarik... mari kita lihat siapa yang menang di panggung presentasi nanti!

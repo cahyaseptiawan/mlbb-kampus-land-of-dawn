@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: NARATOR (PART-20) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[04] (SCENE 2: THE TURN — BERJALAN KELUAR MENGGENGGAM TANGAN LESLEY (`0:25 – 1:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : epik, mengharukan!
+     Teks VO      : Di hadapan tiga ratus tamu konglomerat, Gusion Paxley menggenggam erat tangan Lesley dan melangkah keluar meninggalkan seluruh kemewahan hidupnya!
+
+[11] (SCENE 4: CLIFFHANGER ARC 3 — MUNCULNYA DYRROTH! (`1:55 – 2:30`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : penutup hype Arc 2 → Arc 3!
+     Teks VO      : Arc 2 resmi tamat! Siapa sebenarnya **Dyrroth**, dan apa hubungannya dengan Sekretaris BEM?! Saksikan ledakan aksi baru di **Arc 3 — Part 21!**

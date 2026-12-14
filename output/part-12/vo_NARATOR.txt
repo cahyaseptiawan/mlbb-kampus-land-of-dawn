@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: NARATOR (PART-12) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[04] (SCENE 1: HOOK — INTERVENSI LANCELOT BAROQUE (`0:00 – 0:22`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : cepat
+     Teks VO      : Untuk pertama kalinya, pesona dan kekayaan Keluarga Baroque mentok di hadapan dosen paling ditakuti di kampus!
+
+[16] (SCENE 4: CLIFFHANGER — FOTO MENDIANG AYAH GUSION! (`1:55 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : menggantung keras!
+     Teks VO      : Rahasia lima tahun lalu yang selama ini tersembunyi—akhirnya mulai terbuka tepat di hadapan Gusion sendiri!

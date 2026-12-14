@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: NARATOR (PART-17) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 1: HOOK — AMPLOP EMAS KELUARGA PAXLEY (`0:00 – 0:22`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : misterius
+     Teks VO      : Di balik bayaran menggiurkan, Lesley tahu pintu pesta konglomerat itu bukan tempat yang ramah—tapi ia rela masuk ke sarang singa demi kebenaran ayahnya.
+
+[11] (SCENE 4: CLIFFHANGER — RENCANA KOTOR MALAM GALA (`2:00 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : menggantung panas!
+     Teks VO      : Malam Gala Keluarga Paxley resmi dimulai! Jebakan paling kejam telah terpasang—dan Lesley baru saja melangkah tepat ke tengah aula!

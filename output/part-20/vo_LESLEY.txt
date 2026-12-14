@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-20) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — KARTU HITAM DI ATAS MEJA! (`0:00 – 0:25`))
+     Arahan Emosi : berbisik panik
+     Teks VO      : Gusion, jangan! Jangan buang masa depan dan keluargamu cuma gara-gara aku!
+
+[06] (SCENE 3: SENYUM HANGAT DI LUAR GEDUNG (`1:25 – 1:55`))
+     Arahan Emosi : suara bergetar haru
+     Teks VO      : Gusion... kamu beneran ninggalin semua uangmu? Terus besok kamu tinggal di mana, makan pakai apa?!
+
+[08] (SCENE 3: SENYUM HANGAT DI LUAR GEDUNG (`1:25 – 1:55`))
+     Arahan Emosi : tersenyum tulus di sela mata berkaca-kaca
+     Teks VO      : Dasar nekat... tapi makasih banyak, Gusion.

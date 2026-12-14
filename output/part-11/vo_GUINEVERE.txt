@@ -1,0 +1,24 @@
+=== FILE VO TERPISAH: GUINEVERE (PART-11) ===
+Total Baris: 5
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — KEDATANGAN MEWAH GUINEVERE (`0:00 – 0:18`))
+     Arahan Emosi : suara tinggi elegan, lantang agar semua mahasiswa dengar
+     Teks VO      : Gusion, Sayang! Akhirnya aku resmi pindah ke Universitas Land of Dawn. Mulai hari ini, nggak ada lagi yang boleh lupa siapa **tunangan resmi Gusion Paxley**!
+
+[04] (SCENE 2: ESKALASI — SINDIRAN BANGSAWAN DI KORIDOR (`0:18 – 1:25`))
+     Arahan Emosi : senyum manis tapi merendahkan
+     Teks VO      : Oh, jadi ini **Lesley Vance**? Anak beasiswa yang kemarin sempat bikin heboh satu aula? Pantesan... tampilannya memang sederhana sekali ya.
+
+[06] (SCENE 2: ESKALASI — SINDIRAN BANGSAWAN DI KORIDOR (`0:18 – 1:25`))
+     Arahan Emosi : senyum hilang, suara menajam
+     Teks VO      : Berani sekali kamu bicara begitu! Dengar baik-baik: Gusion itu tunanganku. Jangan mentang-mentang dia sempat membantumu di sidang, kamu jadi berkhayal bisa masuk ke dunia keluarga Paxley. **Tahu diri sedikit pada posisimu.**
+
+[10] (SCENE 3: THE TURN — GUSION MEMBELA LESLEY DI DEPAN GUINEVERE (`1:25 – 1:58`))
+     Arahan Emosi : suara bergetar malu & marah
+     Teks VO      : Gusion?! Kamu membela anak beasiswa ini di depan semua orang daripada tunanganmu sendiri?!
+
+[16] (SCENE 4: CLIFFHANGER — PASANGAN TIM PROYEK BESAR! (`1:58 – 2:25`))
+     Arahan Emosi : berbisik geram, tangan mengepal
+     Teks VO      : Satu tim berdua?! Nggak akan kubiarkan! Kak **Lancelot** pasti nggak akan tinggal diam soal ini!

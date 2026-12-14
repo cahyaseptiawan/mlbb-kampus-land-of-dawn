@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: NARATOR (PART-16) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[05] (SCENE 2: MIE INSTAN PERTAMA SEUMUR HIDUP GUSION (`0:20 – 1:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : hangat, tersenyum
+     Teks VO      : Seumur hidupnya, Gusion terbiasa makan hidangan bintang lima bersama para pebisnis. Ini pertama kalinya ia duduk lesehan makan mie instan di kamar kos.
+
+[12] (SCENE 4: CLIFFHANGER — MATA DINGIN DI UJUNG GANG (`1:58 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : mencekam tiba-tiba!
+     Teks VO      : Gusion melangkah pulang dengan hati paling ringan dalam hidupnya. Namun ia sama sekali tidak sadar... di ujung gang gelap itu, sepasang mata sudah mengawasi mereka sejak tadi!
+
+[14] (SCENE 4: CLIFFHANGER — MATA DINGIN DI UJUNG GANG (`1:58 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : menggantung tajam
+     Teks VO      : Malam Gala Keluarga Paxley?! Apakah Aamon ingin menyambut Lesley... atau justru mempermalukannya di depan seluruh konglomerat?!

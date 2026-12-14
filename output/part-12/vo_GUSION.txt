@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: GUSION (PART-12) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[09] (SCENE 3: THE TURN — KERJA KELOMPOK PERTAMA YANG KAKU (`1:25 – 1:55`))
+     Arahan Emosi : serius, menatap langsung
+     Teks VO      : Les, jujur aja. Kemarin sore di kantin kamu masih senyum sama aku. Kenapa hari ini kamu natap aku kayak musuh lagi?
+
+[11] (SCENE 3: THE TURN — KERJA KELOMPOK PERTAMA YANG KAKU (`1:25 – 1:55`))
+     Arahan Emosi : mengernyit bingung
+     Teks VO      : Di apartemenku sendirian. Memangnya kenapa?
+
+[13] (SCENE 4: CLIFFHANGER — FOTO MENDIANG AYAH GUSION! (`1:55 – 2:25`))
+     Arahan Emosi : suara tercekat, bergetar pelan
+     Teks VO      : Lesley... dari mana kamu dapat foto ini?!
+
+[15] (SCENE 4: CLIFFHANGER — FOTO MENDIANG AYAH GUSION! (`1:55 – 2:25`))
+     Arahan Emosi : tidak melepaskan pandangannya dari foto, suara bergetar
+     Teks VO      : Pria berjas biru yang merangkul ayahmu di foto ini... **itu mendiang Ayahku, pemimpin Yayasan Paxley yang dulu!**

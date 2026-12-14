@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: GUINEVERE (PART-19) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — JAS GUSION DI BAHU LESLEY (`0:00 – 0:25`))
+     Arahan Emosi : suara bergetar marah
+     Teks VO      : Gusion, kamu sudah gila?! Dia mencuri gaun desainer dari ruang VIP! Bukti di depan mata masih kamu bela?!
+
+[06] (SCENE 2: THE TURN — KEDATANGAN ODETTE & LANCELOT! (`0:25 – 1:40`))
+     Arahan Emosi : mundur selangkah, mata berkaca-kaca malu
+     Teks VO      : K-Kak Lancelot... bukan begitu, aku cuma—

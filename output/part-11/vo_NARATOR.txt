@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: NARATOR (PART-11) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 1: HOOK — KEDATANGAN MEWAH GUINEVERE (`0:00 – 0:18`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : dramatis
+     Teks VO      : Baru saja kasus beasiswa selesai, badai baru langsung menghantam gerbang kampus—**Guinevere Baroque**, putri konglomerat yang sejak kecil dijodohkan dengan Gusion!
+
+[17] (SCENE 4: CLIFFHANGER — PASANGAN TIM PROYEK BESAR! (`1:58 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : menggantung panas
+     Teks VO      : Baru saja Guinevere kalah langkah—ia langsung memanggil kakak kandungnya, sang seleb kampus paling berpengaruh di Universitas Land of Dawn!

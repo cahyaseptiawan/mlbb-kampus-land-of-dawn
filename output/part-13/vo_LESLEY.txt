@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-13) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — RAHASIA YANG BELUM BISA DIUCAPKAN (`0:00 – 0:25`))
+     Arahan Emosi : menunduk lalu menatap tegas
+     Teks VO      : Karena aku sendiri baru tahu kemarin. Dan sebelum aku yakin siapa yang benar-benar jujur di keluarga Paxley... maaf, Gusion, aku belum bisa cerita apa-apa.
+
+[05] (SCENE 2: MUNCULNYA ODETTE YANG RAMAH (`0:25 – 1:25`))
+     Arahan Emosi : agak kaget tapi melunak
+     Teks VO      : Kak Odette? Aku kira semua orang di lingkaran Keluarga Baroque bakal memusuhiku juga...
+
+[09] (SCENE 3: THE TURN — PERINGATAN ODETTE TENTANG PROVOKATOR (`1:25 – 1:55`))
+     Arahan Emosi : berbisik tajam
+     Teks VO      : Kantor Wakil Rektor... **Bu Alice** lagi?! Dia sengaja memanfaatkan rasa cemburu Guinevere buat menyerangku!

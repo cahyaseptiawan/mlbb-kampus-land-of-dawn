@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-17) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — AMPLOP EMAS KELUARGA PAXLEY (`0:00 – 0:22`))
+     Arahan Emosi : menatap alamat gedung di kartu dengan mata tajam
+     Teks VO      : Chou... lihat alamat pestanya. **Gedung Pusat Paxley Tower.** Di lantai tiga gedung itu dulunya ruang kerja terakhir Ayah sebelum kecelakaan. Ini satu-satunya kesempatanku masuk ke sana secara resmi!
+
+[05] (SCENE 2: PERSIAPAN & KEBAIKAN HATI ODETTE (`0:22 – 1:35`))
+     Arahan Emosi : terkejut, ragu
+     Teks VO      : Kak Odette... gaun ini pasti mahal banget! Aku nggak sanggup kalau nanti kenapa-kenapa—
+
+[07] (SCENE 2: PERSIAPAN & KEBAIKAN HATI ODETTE (`0:22 – 1:35`))
+     Arahan Emosi : mata berkaca-kaca haru
+     Teks VO      : Makasih banyak, Kak Odette...

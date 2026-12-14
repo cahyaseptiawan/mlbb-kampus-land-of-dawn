@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: NARATOR (PART-14) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — SABOTASE CAT HITAM! (`0:00 – 0:18`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : cepat, mendesak
+     Teks VO      : Enam puluh menit menuju penjurian final—dan seluruh hasil kerja keras Lesley dan Gusion baru saja disabotase habis-habisan!
+
+[14] (SCENE 4: CLIFFHANGER — DETIK TERAKHIR SEBELUM DISKUALIFIKASI! (`1:58 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : hype tinggi!
+     Teks VO      : Wajah Guinevere langsung membeku! Apa yang sebenarnya disiapkan Gusion dan Lesley di layar raksasa aula?!

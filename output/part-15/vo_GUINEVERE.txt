@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: GUINEVERE (PART-15) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — EJEKAN TERAKHIR GUINEVERE (`0:00 – 0:18`))
+     Arahan Emosi : lantang mengejek
+     Teks VO      : Pak Tigreal, mereka naik panggung tanpa papan pameran maupun maket fisik! Apa ini bukan menghina dewan juri?!
+
+[08] (SCENE 3: JUARA 1 MUTLAK & WAJAH PUCAT GUINEVERE (`1:35 – 2:00`)) [EFEK: LIGHT REVERB / SUARA HATI - MULUT TERTUTUP]
+     Arahan Emosi : echo tipis, bergetar cemburu
+     Teks VO      : Bahkan di panggung sebesar ini aku masih kalah darinya?! Tidak... aku tidak akan berhenti sampai di sini! Masih ada **Malam Gala Keluarga Paxley** minggu depan!

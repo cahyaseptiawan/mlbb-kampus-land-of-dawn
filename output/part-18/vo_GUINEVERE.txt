@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: GUINEVERE (PART-18) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[06] (SCENE 2: ESKALASI — JEBAKAN ANGGUR MERAH! (`0:25 – 1:25`))
+     Arahan Emosi : melangkah maju dengan suara super lantang agar semua tamu menoleh
+     Teks VO      : Astaga!! Lihat semuanya! Pelayan, kau tahu nggak gaun yang dia pakai itu **gaun desainer edisi terbatas seharga delapan puluh juta**?! Mana mungkin anak beasiswa miskin mampu membelinya?!
+
+[07] (SCENE 3: PENGHINAAN PUBLIK & FITNAH PENCURIAN (`1:25 – 2:00`))
+     Arahan Emosi : lantang, menuduh di depan semua tamu
+     Teks VO      : Keamanan!! Tangkap dia! Gaun ini pasti **hasil curian dari ruang ganti VIP!** Dasar anak beasiswa nggak tahu malu—sudah menyelinap masuk pesta konglomerat, masih berani mencuri pula!
+
+[10] (SCENE 4: CLIFFHANGER — TAMPARAN YANG DITAHAN GUSION! (`2:00 – 2:25`))
+     Arahan Emosi : murka kehilangan kendali
+     Teks VO      : BERANI-BERANINYA KAU MENUDUHKU DI DEPAN SEMUA ORANG!!

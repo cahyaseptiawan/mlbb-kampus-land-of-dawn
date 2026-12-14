@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: LESLEY (PART-12) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[06] (SCENE 2: LANCELOT MENGUJI LESLEY DI KORIDOR (`0:22 – 1:25`))
+     Arahan Emosi : tenang, sedikit menyindir balik
+     Teks VO      : Kak Lancelot, kalau tujuan hidupku cuma uang bangsawan, kemarin aku sudah ambil cek dan tawaran dari orang-orang kaya di kampus ini. Aku di sini buat kuliah dan menang proyek pakai kemampuan—bukan pakai **sumbangan laboratorium**.
+
+[10] (SCENE 3: THE TURN — KERJA KELOMPOK PERTAMA YANG KAKU (`1:25 – 1:55`))
+     Arahan Emosi : menghindari tatapan, suara kaku
+     Teks VO      : Kita cuma rekan proyek, Gusion. Oh ya, semalam jam tujuh malam... kamu di mana?
+
+[12] (SCENE 3: THE TURN — KERJA KELOMPOK PERTAMA YANG KAKU (`1:25 – 1:55`)) [EFEK: LIGHT REVERB / SUARA HATI - MULUT TERTUTUP]
+     Arahan Emosi : echo tipis
+     Teks VO      : Kalau bukan Gusion yang pakai jaket biru-emas di gudang semalam... berarti hanya ada satu orang lagi.
+
+[14] (SCENE 4: CLIFFHANGER — FOTO MENDIANG AYAH GUSION! (`1:55 – 2:25`))
+     Arahan Emosi : panik, langsung meraih foto
+     Teks VO      : Gusion—kembalikan! Itu foto pribadi keluargaku!

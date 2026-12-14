@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-11) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[05] (SCENE 2: ESKALASI — SINDIRAN BANGSAWAN DI KORIDOR (`0:18 – 1:25`))
+     Arahan Emosi : datar, sangat tenang
+     Teks VO      : Ada perlu apa? Kalau tidak ada urusan penting, tolong minggir. Aku mau masuk kelas.
+
+[08] (SCENE 2: ESKALASI — SINDIRAN BANGSAWAN DI KORIDOR (`0:18 – 1:25`))
+     Arahan Emosi : melirik Chou pelan
+     Teks VO      : Chou, sudah...
+
+[12] (SCENE 3: THE TURN — GUSION MEMBELA LESLEY DI DEPAN GUINEVERE (`1:25 – 1:58`))
+     Arahan Emosi : berjalan melewati Gusion, suara dingin menjaga jarak
+     Teks VO      : Terima kasih, Gusion. Tapi lain kali aku bisa mengurus urusanku sendiri.

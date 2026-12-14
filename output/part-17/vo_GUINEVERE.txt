@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: GUINEVERE (PART-17) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[08] (SCENE 3: THE TURN — PENYADAPAN DI BALIK PINTU (`1:35 – 2:00`)) [EFEK: LIGHT REVERB / SUARA HATI - MULUT TERTUTUP]
+     Arahan Emosi : echo tipis, sinis penuh rencana
+     Teks VO      : Gaun malam desainer pinjaman tanpa nota bukti? Bagus sekali... sepertinya besok malam akan jadi tontonan paling memalukan seumur hidupmu, Lesley Vance!
+
+[09] (SCENE 4: CLIFFHANGER — RENCANA KOTOR MALAM GALA (`2:00 – 2:25`))
+     Arahan Emosi : dingin, penuh dendam
+     Teks VO      : Besok malam begitu dia melintas di dekat meja utama, pastikan anggur merah tumpah tepat ke gaunnya—lalu aku sendiri yang akan menuduhnya **mencuri gaun mewah di ruang VIP**!

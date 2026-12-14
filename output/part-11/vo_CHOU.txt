@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: CHOU (PART-11) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[07] (SCENE 2: ESKALASI — SINDIRAN BANGSAWAN DI KORIDOR (`0:18 – 1:25`))
+     Arahan Emosi : menyela santai tapi pedas
+     Teks VO      : Waduh, Mbak! Yang ngejar-ngejar kemarin perasaan bukan Lesley deh—justru Gusion sendiri yang tiap hari mondar-mandir nyariin Lesley!
+
+[15] (SCENE 4: CLIFFHANGER — PASANGAN TIM PROYEK BESAR! (`1:58 – 2:25`))
+     Arahan Emosi : berteriak kaget melihat papan
+     Teks VO      : HAH?! Les! Kamu satu tim sama **Gusion Paxley**?!

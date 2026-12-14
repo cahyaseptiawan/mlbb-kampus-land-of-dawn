@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: GUSION (PART-16) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 1: HOOK — TAMU TAK TERDUGA DI KOSAN (`0:00 – 0:20`))
+     Arahan Emosi : tersenyum hangat, sopan
+     Teks VO      : Halo, Harley. Maaf ya mendadak mampir malam-malam. Boleh aku numpang berteduh sebentar?
+
+[06] (SCENE 2: MIE INSTAN PERTAMA SEUMUR HIDUP GUSION (`0:20 – 1:25`))
+     Arahan Emosi : kaget nikmat setelah menyuap
+     Teks VO      : Eh... serius, ini enak banget?! Kenapa koki di rumahku nggak pernah bikin yang rasanya sehangat ini?
+
+[09] (SCENE 3: THE TURN — PENGAKUAN TULUS GUSION (`1:25 – 1:58`))
+     Arahan Emosi : pelan, sangat tulus
+     Teks VO      : Les... tahu nggak? Di rumahku yang sebesar istana, aku sama Kak Aamon bahkan jarang makan di satu meja yang sama. Malam ini... pertama kalinya sejak Ayah meninggal, aku ngerasa makan malam di sebuah **rumah**.
+
+[11] (SCENE 3: THE TURN — PENGAKUAN TULUS GUSION (`1:25 – 1:58`))
+     Arahan Emosi : tersenyum hangat menatap mata kiri Lesley
+     Teks VO      : Hati-hati ngomong begitu... nanti aku betah datang ke sini setiap hari.

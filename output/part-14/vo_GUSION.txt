@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: GUSION (PART-14) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[07] (SCENE 3: THE TURN — CADANGAN JENIUS GUSION (`1:15 – 1:58`))
+     Arahan Emosi : sangat tenang, tersenyum miring
+     Teks VO      : Cuma segini cara mereka main? Mereka bisa menyiram cat ke papan kertas—**tapi mereka lupa aku sudah menyalin seluruh file RAW dan desain 3D kita ke laptopku semalam!**
+
+[09] (SCENE 3: THE TURN — CADANGAN JENIUS GUSION (`1:15 – 1:58`))
+     Arahan Emosi : menatap tajam penuh keyakinan
+     Teks VO      : Siapa bilang kita butuh papan kertas? Kita pakai **layar LED raksasa aula** buat pameran dokumenter digital + foto mentah langsung dari kameramu! Chou—tolong ambil kabel HDMI dan foto cadangan di ruang Alucard, SEKARANG!
+
+[13] (SCENE 4: CLIFFHANGER — DETIK TERAKHIR SEBELUM DISKUALIFIKASI! (`1:58 – 2:25`))
+     Arahan Emosi : suara lantang menggema dari arah pintu aula
+     Teks VO      : **Tunggu, Pak Tigreal! Tim 01 siap presentasi!**

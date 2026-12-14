@@ -163,6 +163,34 @@
         "style": 0.35
       }
     },
+    "LANCELOT": {
+      "role": "Kakak Guinevere — Seleb Kampus Konglomerat (Arc 2+)",
+      "gender_age": "Pria muda 21-23 tahun",
+      "timbre_lock": "Tenor karismatik penuh percaya diri, agak dramatis & jenaka di luar tapi adil saat serius",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_LANCELOT",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_LANCELOT.wav",
+      "settings": {
+        "speed": 1.02,
+        "stability": 0.55,
+        "similarity_boost": 0.85,
+        "style": 0.40
+      }
+    },
+    "ODETTE": {
+      "role": "Pacar Lancelot — Mahasiswi Musik & Pendukung Lesley (Arc 2+)",
+      "gender_age": "Wanita muda 20-22 tahun",
+      "timbre_lock": "Suara lembut, hangat, menenangkan, penuh empati dan elegan",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_ODETTE",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_ODETTE.wav",
+      "settings": {
+        "speed": 0.96,
+        "stability": 0.65,
+        "similarity_boost": 0.85,
+        "style": 0.25
+      }
+    },
     "SENIOR_PANITIA": {
       "role": "Figuran Antek Alice (Arc 1)",
       "gender_age": "Pria muda 21-22 tahun",

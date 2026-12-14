@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: GUINEVERE (PART-12) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[03] (SCENE 1: HOOK — INTERVENSI LANCELOT BAROQUE (`0:00 – 0:22`))
+     Arahan Emosi : menghentakkan kaki kesal
+     Teks VO      : Kak! Kok Pak Tigreal nggak mempan sih?!
+
+[08] (SCENE 2: LANCELOT MENGUJI LESLEY DI KORIDOR (`0:22 – 1:25`))
+     Arahan Emosi : kesal berat
+     Teks VO      : Kak Lancelot!! Kamu ini di pihak siapa sih?!

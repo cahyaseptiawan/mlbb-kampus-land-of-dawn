@@ -1,0 +1,12 @@
+=== FILE VO TERPISAH: CHOU (PART-14) ===
+Total Baris: 2
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[04] (SCENE 2: ESKALASI — SINDIRAN GUINEVERE (`0:18 – 1:15`))
+     Arahan Emosi : geram, menunjuk
+     Teks VO      : Hei! Ruang studio ini kan dikunci dari malam! Cuma orang yang punya kunci cadangan yang bisa masuk—kamu pelakunya ya?!
+
+[10] (SCENE 3: THE TURN — CADANGAN JENIUS GUSION (`1:15 – 1:58`))
+     Arahan Emosi : salut cepat, langsung lari
+     Teks VO      : Siap Bos! Aku lari secepat kilat!

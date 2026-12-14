@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: LESLEY (PART-16) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — TAMU TAK TERDUGA DI KOSAN (`0:00 – 0:20`))
+     Arahan Emosi : salah tingkah, cepat menyela
+     Teks VO      : Harley, pelankan suaramu! Di luar hujan deras, dia cuma kebetulan mengantar Kakak pulang.
+
+[07] (SCENE 2: MIE INSTAN PERTAMA SEUMUR HIDUP GUSION (`0:20 – 1:25`))
+     Arahan Emosi : tertawa lembut
+     Teks VO      : Itu cuma mie instan tiga ribuan ditambah telur rebus, Gusion. Kelihatan banget nggak pernah hidup susah.
+
+[10] (SCENE 3: THE TURN — PENGAKUAN TULUS GUSION (`1:25 – 1:58`))
+     Arahan Emosi : tersentuh, suara lembut
+     Teks VO      : Gusion... kalau kamu lagi capek sama tekanan keluargamu, pintu kosan ini selalu terbuka kok buat semangkuk mie instan.

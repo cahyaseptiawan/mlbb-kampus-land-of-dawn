@@ -1,0 +1,20 @@
+=== FILE VO TERPISAH: GUSION (PART-11) ===
+Total Baris: 4
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[02] (SCENE 1: HOOK — KEDATANGAN MEWAH GUINEVERE (`0:00 – 0:18`))
+     Arahan Emosi : dingin, suara rendah kesal
+     Teks VO      : Guinevere, jangan bikin keributan di depan gerbang. Pertunangan itu cuma kesepakatan orang tua kita—bukan keinginanku.
+
+[09] (SCENE 3: THE TURN — GUSION MEMBELA LESLEY DI DEPAN GUINEVERE (`1:25 – 1:58`))
+     Arahan Emosi : menarik lengannya, nada sedingin es
+     Teks VO      : Cukup, Guinevere! Kalau kamu pindah ke kampus ini cuma buat merundung teman sekelasku, lebih baik kamu pulang sekarang juga.
+
+[11] (SCENE 3: THE TURN — GUSION MEMBELA LESLEY DI DEPAN GUINEVERE (`1:25 – 1:58`))
+     Arahan Emosi : tajam
+     Teks VO      : Aku sudah bilang berkali-kali—aku nggak pernah menyetujui pertunangan itu!
+
+[13] (SCENE 3: THE TURN — GUSION MEMBELA LESLEY DI DEPAN GUINEVERE (`1:25 – 1:58`))
+     Arahan Emosi : tertegun menatap punggung Lesley
+     Teks VO      : Tunggu, Les—kok kamu tiba-tiba dingin lagi?

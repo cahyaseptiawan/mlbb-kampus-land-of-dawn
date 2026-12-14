@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: HARLEY (PART-16) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[01] (SCENE 1: HOOK — TAMU TAK TERDUGA DI KOSAN (`0:00 – 0:20`))
+     Arahan Emosi : kaget campur jahil
+     Teks VO      : Kak?! Tunggu dulu—ini beneran **Gusion Paxley**?! Kakak bawa pulang pewaris kampus ke kosan kita?!
+
+[04] (SCENE 1: HOOK — TAMU TAK TERDUGA DI KOSAN (`0:00 – 0:20`))
+     Arahan Emosi : nyengir lebar penuh semangat
+     Teks VO      : Masuk aja, Bang Gusion! Kebetulan Kakak belum masak apa-apa kecuali... **mie instan!**
+
+[08] (SCENE 2: MIE INSTAN PERTAMA SEUMUR HIDUP GUSION (`0:20 – 1:25`))
+     Arahan Emosi : sambil merapikan buku
+     Teks VO      : Bang Gusion, Kak Lesley itu kalau di kampus kelihatan galak, tapi di rumah dia yang paling hebat ngurus semuanya. Makasih ya udah belain Kakak di sidang kemarin. Aku masuk kamar belajar dulu ya!

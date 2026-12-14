@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: NARATOR (PART-19) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[04] (SCENE 2: THE TURN — KEDATANGAN ODETTE & LANCELOT! (`0:25 – 1:40`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : memuaskan maksimal!
+     Teks VO      : Seketika seluruh ruangan gempar! Semua kamera ponsel yang tadinya merekam Lesley kini langsung berbalik menyorot wajah pucat Guinevere!
+
+[09] (SCENE 3: CLIFFHANGER — ULTIMATUM KERAS AAMON PAXLEY! (`1:40 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : mencekam!
+     Teks VO      : Satu suara saja langsung membekukan tiga ratus tamu konglomerat di dalam aula!
+
+[11] (SCENE 3: CLIFFHANGER — ULTIMATUM KERAS AAMON PAXLEY! (`1:40 – 2:25`)) [NARATOR - MULUT KARAKTER HARUS TERTUTUP]
+     Arahan Emosi : menggantung panas!
+     Teks VO      : Harta ratusan miliar... atau menggenggam tangan Lesley?! Apa pilihan Gusion di Klimaks Arc 2?!

@@ -162,6 +162,44 @@ def export_part(md_path: Path, output_root: Path):
     print(f"[OK] {md_path.name} -> {out_dir} ({len(vo_by_speaker)} file VO terpisah, {len(prompts)} prompt visual/video)")
 
 
+def build_arc_books(repo_root: Path):
+    """Menghasilkan file Buku Naskah Narasi & Dialog bersih per Arc agar mudah dibaca & didubbing."""
+    for arc_dir in sorted((repo_root / "scripts").glob("arc-*")):
+        part_files = sorted(arc_dir.glob("part-*.md"))
+        if not part_files:
+            continue
+        arc_label = arc_dir.name.upper().replace("-", "_")
+        book_path = arc_dir / f"NARASI_DIALOG_FULL_{arc_label}.md"
+        lines_out = [
+            f"# Buku Naskah Narasi & Dialog — {arc_dir.name.upper()} (Siap Dubbing / VO)",
+            "",
+            "> File ini berisi **khusus Narasi (`[VO: NARATOR]`) dan Dialog Karakter (`[VO: KARAKTER]`)** yang sudah dipisahkan jelas tanpa teks prompt teknis, agar kamu dan pengisi suara/TTS bisa langsung membaca alurnya dari awal sampai akhir Arc.",
+            "",
+            "---",
+            "",
+        ]
+        for pf in part_files:
+            first_line = pf.read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip()
+            _, full_audio_order, _ = parse_script(pf)
+            lines_out.append(f"## {first_line}")
+            lines_out.append("")
+            last_scene = None
+            for e in full_audio_order:
+                if e["scene"] != last_scene:
+                    lines_out.append(f"### {e['scene']}")
+                    last_scene = e["scene"]
+                tag = "VO: NARATOR" if e["speaker_key"] == "NARATOR" else (
+                    f"VO: {e['speaker']} (BATIN — ECHO)" if e["is_batin"] else f"VO: {e['speaker']}"
+                )
+                emo = f" *({e['direction']})*" if e["direction"] else ""
+                lines_out.append(f"- **[{tag}]**{emo}: \"{e['text']}\"")
+            lines_out.append("")
+            lines_out.append("---")
+            lines_out.append("")
+        book_path.write_text("\n".join(lines_out), encoding="utf-8")
+        print(f"[OK] Buku Narasi & Dialog dibuat: {book_path}")
+
+
 def main():
     repo_root = Path(__file__).resolve().parent.parent
     output_root = repo_root / "output"
@@ -179,6 +217,7 @@ def main():
             sys.exit(1)
         for sf in script_files:
             export_part(sf, output_root)
+        build_arc_books(repo_root)
     else:
         target = Path(sys.argv[1])
         if not target.is_absolute():

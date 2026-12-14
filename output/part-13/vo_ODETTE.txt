@@ -1,0 +1,16 @@
+=== FILE VO TERPISAH: ODETTE (PART-13) ===
+Total Baris: 3
+PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
+================================================================
+
+[04] (SCENE 2: MUNCULNYA ODETTE YANG RAMAH (`0:25 – 1:25`))
+     Arahan Emosi : lembut, sangat ramah
+     Teks VO      : Hati-hati, kertas cetaknya nanti lecet! Kamu Lesley, kan? Kenalin, aku **Odette**. Maaf ya soal sikap Guinevere dan Lancelot tadi pagi.
+
+[06] (SCENE 2: MUNCULNYA ODETTE YANG RAMAH (`0:25 – 1:25`))
+     Arahan Emosi : tersenyum hangat
+     Teks VO      : Nggak kok. Malah Lancelot dari tadi di ruang musik nggak berhenti memuji nyalimu. Jujur, aku juga kagum sama foto-fotomu di mading UKM Pers.
+
+[08] (SCENE 3: THE TURN — PERINGATAN ODETTE TENTANG PROVOKATOR (`1:25 – 1:55`))
+     Arahan Emosi : suara pelan cemas
+     Teks VO      : Tapi Les... hati-hati dengan proyekmu besok. Guinevere itu aslinya cuma anak manja yang kesepian karena selalu ditekan keluarganya. Tapi kemarin sore aku lihat dia keluar dari **kantor Wakil Rektor** dengan tatapan sangat marah.

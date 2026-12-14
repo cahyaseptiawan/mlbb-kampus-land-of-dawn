@@ -13,6 +13,15 @@ Repositori produksi resmi untuk serial drama pendek vertikal (`9:16`) bertema **
 
 ---
 
+## Akses Cepat Naskah Narasi & Dialog (Siap Baca / Dubbing)
+
+- **Buku Narasi & Dialog Lengkap ARC 1 (Part 1 – Part 10):** [`scripts/arc-01/NARASI_DIALOG_FULL_ARC_01.md`](scripts/arc-01/NARASI_DIALOG_FULL_ARC_01.md)
+- **Buku Narasi & Dialog Lengkap ARC 2 (Part 11 – Part 20):** [`scripts/arc-02/NARASI_DIALOG_FULL_ARC_02.md`](scripts/arc-02/NARASI_DIALOG_FULL_ARC_02.md)
+- **Naskah Lengkap + Prompt Kamera & I2V per Part:** [`scripts/arc-01/`](scripts/arc-01/) & [`scripts/arc-02/`](scripts/arc-02/)
+- **File VO Terpisah per Karakter (`vo_NARATOR.txt`, `vo_LESLEY.txt`, `vo_GUSION.txt`, dst.):** [`output/`](output/)
+
+---
+
 ## Master Character Reference Gallery (Live-Action C-Drama — Batch 1)
 
 | Karakter | Peran | Master Turnaround Sheet (Locked) |

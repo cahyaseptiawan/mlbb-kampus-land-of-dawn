@@ -1,0 +1,11 @@
+# Media sementara & cache editing
+*.tmp
+*.bak
+*.cache
+.DS_Store
+Thumbs.db
+
+# Render besar (opsional jika tidak ingin masuk git)
+*.mp4
+*.mov
+*.wav

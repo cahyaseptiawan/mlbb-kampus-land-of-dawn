@@ -1,0 +1,181 @@
+{
+  "project": "Di Balik Gerbang Universitas Land of Dawn (70 Part)",
+  "rule": "JANGAN UBAH voice_id ATAU BASE TIMBRE SETELAH DIKUNCI DI PART 1. Isi field voice_id sesuai akun TTS (ElevenLabs / Fish Audio / Gemini TTS) yang kamu gunakan.",
+  "global_audio_spec": {
+    "sample_rate_hz": 48000,
+    "target_loudness_lufs": -14,
+    "narrator_subtitle_color": "#FFD54F",
+    "character_subtitle_color": "#FFFFFF",
+    "batin_reverb_wet_percent": 18
+  },
+  "voices": {
+    "NARATOR": {
+      "role": "Pembaca Narasi (TERPISAH TOTAL dari semua karakter)",
+      "gender_age": "Pria dewasa 28-35 tahun",
+      "timbre_lock": "Bariton hangat-dramatis ala pencerita C-Drama YouTube, netral namun menegangkan, artikulasi sangat tegas",
+      "provider": "ISI_PROVIDER_DISINI (mis. ElevenLabs / FishAudio / GeminiTTS)",
+      "voice_id": "LOCK_VOICE_ID_NARATOR",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_NARATOR.wav",
+      "settings": {
+        "speed": 1.0,
+        "stability": 0.65,
+        "similarity_boost": 0.85,
+        "style": 0.25
+      }
+    },
+    "LESLEY": {
+      "role": "Protagonis Wanita — Mahasiswi Beasiswa",
+      "gender_age": "Wanita muda 19-21 tahun",
+      "timbre_lock": "Alto jernih, tegas, berwibawa untuk usianya, tidak manja, tajam saat marah & lembut saat bicara pada Harley",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_LESLEY",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_LESLEY.wav",
+      "settings": {
+        "speed": 1.0,
+        "stability": 0.55,
+        "similarity_boost": 0.85,
+        "style": 0.35
+      }
+    },
+    "GUSION": {
+      "role": "Protagonis Pria — Putra Kedua Paxley",
+      "gender_age": "Pria muda 20-22 tahun",
+      "timbre_lock": "Tenor-bariton agak rendah, dingin, santai sarkastik di awal, melembut tenang saat peduli",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_GUSION",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_GUSION.wav",
+      "settings": {
+        "speed": 0.96,
+        "stability": 0.60,
+        "similarity_boost": 0.85,
+        "style": 0.25
+      }
+    },
+    "CHOU": {
+      "role": "Sahabat — Anak Beasiswa Olahraga",
+      "gender_age": "Pria muda 19-21 tahun",
+      "timbre_lock": "Tenor cerah, energik, santai ekspresif, penuh semangat ala mahasiswa olahraga",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_CHOU",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_CHOU.wav",
+      "settings": {
+        "speed": 1.06,
+        "stability": 0.50,
+        "similarity_boost": 0.85,
+        "style": 0.45
+      }
+    },
+    "AAMON": {
+      "role": "Ketua Yayasan Paxley — Kakak Gusion",
+      "gender_age": "Pria dewasa muda 25-28 tahun",
+      "timbre_lock": "Bariton dalam & berat, sangat tenang, dingin berwibawa, tempo lambat terukur (BERBEDA dari Narator!)",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_AAMON",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_AAMON.wav",
+      "settings": {
+        "speed": 0.90,
+        "stability": 0.72,
+        "similarity_boost": 0.88,
+        "style": 0.15
+      }
+    },
+    "ALICE": {
+      "role": "Wakil Rektor — Antagonis Utama",
+      "gender_age": "Wanita dewasa 32-38 tahun",
+      "timbre_lock": "Mezzo-soprano lembut elegan penuh sindiran manis di depan umum, berubah dingin tajam saat mengancam",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_ALICE",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_ALICE.wav",
+      "settings": {
+        "speed": 0.93,
+        "stability": 0.60,
+        "similarity_boost": 0.85,
+        "style": 0.35
+      }
+    },
+    "HARLEY": {
+      "role": "Adik Kandung Lesley",
+      "gender_age": "Remaja laki-laki 15-16 tahun",
+      "timbre_lock": "Suara remaja cerah, pintar, penuh semangat, terdengar polos & tulus saat cemas",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_HARLEY",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_HARLEY.wav",
+      "settings": {
+        "speed": 1.08,
+        "stability": 0.52,
+        "similarity_boost": 0.85,
+        "style": 0.40
+      }
+    },
+    "ALUCARD": {
+      "role": "Senior — Ketua UKM Pers Kampus",
+      "gender_age": "Pria muda 21-23 tahun",
+      "timbre_lock": "Bariton muda mantap sedikit serak keren, tegas & dapat diandalkan",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_ALUCARD",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_ALUCARD.wav",
+      "settings": {
+        "speed": 0.98,
+        "stability": 0.62,
+        "similarity_boost": 0.85,
+        "style": 0.25
+      }
+    },
+    "MIYA": {
+      "role": "Senior — Ketua BEM",
+      "gender_age": "Wanita muda 21-22 tahun",
+      "timbre_lock": "Suara jernih, tenang, teratur, tegas seperti pemimpin organisasi mahasiswa",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_MIYA",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_MIYA.wav",
+      "settings": {
+        "speed": 1.0,
+        "stability": 0.65,
+        "similarity_boost": 0.85,
+        "style": 0.20
+      }
+    },
+    "TIGREAL": {
+      "role": "Kepala Kemahasiswaan — Dosen Disiplin",
+      "gender_age": "Pria paruh baya 40-46 tahun",
+      "timbre_lock": "Bass lantang, berwibawa, jujur, disiplin tinggi",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_TIGREAL",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_TIGREAL.wav",
+      "settings": {
+        "speed": 0.95,
+        "stability": 0.70,
+        "similarity_boost": 0.88,
+        "style": 0.20
+      }
+    },
+    "GUINEVERE": {
+      "role": "Tunangan Gusion (Mulai Part 10 / Arc 2)",
+      "gender_age": "Wanita muda 19-21 tahun",
+      "timbre_lock": "Soprano elegan bangsawan, agak angkuh & tajam di Arc 2, tulus lembut di Arc 6",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_GUINEVERE",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_GUINEVERE.wav",
+      "settings": {
+        "speed": 1.0,
+        "stability": 0.58,
+        "similarity_boost": 0.85,
+        "style": 0.35
+      }
+    },
+    "SENIOR_PANITIA": {
+      "role": "Figuran Antek Alice (Arc 1)",
+      "gender_age": "Pria muda 21-22 tahun",
+      "timbre_lock": "Tenor agak cempreng/sombong saat berkuasa, berubah gagap panik saat terpojok",
+      "provider": "ISI_PROVIDER_DISINI",
+      "voice_id": "LOCK_VOICE_ID_SENIOR_PANITIA",
+      "golden_sample_file": "assets/audio/voice_samples/SAMPLE_SENIOR_PANITIA.wav",
+      "settings": {
+        "speed": 1.05,
+        "stability": 0.50,
+        "similarity_boost": 0.80,
+        "style": 0.40
+      }
+    }
+  }
+}

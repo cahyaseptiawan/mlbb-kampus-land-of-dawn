@@ -15,8 +15,8 @@ Repositori produksi resmi untuk serial drama pendek vertikal (`9:16`) bertema **
 
 ## Akses Cepat Produksi (Siap Pakai)
 
-- **Paket Google Flow (Veo 3 / 3.1) PART 01 — 16 Start Frame `9:16` + 10 Potret Ingredient + 18 Prompt Copy-Paste:** [`google-flow/part-01/GOOGLE_FLOW_PART_01_PROMPTS.md`](google-flow/part-01/GOOGLE_FLOW_PART_01_PROMPTS.md) & [`google-flow/part-01/google_flow_part01.csv`](google-flow/part-01/google_flow_part01.csv)
-- **Video Draft Preview Part 1 (`1080×1920`, `2:37`, VO Terpisah + BGM/SFX):** [`render/part-01/PART_01_DRAMA_KAMPUS_MLBB_SHORTS.mp4`](render/part-01/PART_01_DRAMA_KAMPUS_MLBB_SHORTS.mp4)
+- **VIDEO FINAL PART 1 (Full 17 Klip Veo 3.1 Live-Action + Lip-Sync + VO Narator Terpisah, `1080×1920`, `2:02`):** [`render/part-01/PART_01_VEO3_FINAL_SHORTS.mp4`](render/part-01/PART_01_VEO3_FINAL_SHORTS.mp4)
+- **Paket Google Flow (Veo 3 / 3.1) PART 01 — 16 Start Frame `9:16` + 10 Potret Ingredient + 18 Prompt + Urutan Edit:** [`google-flow/part-01/GOOGLE_FLOW_PART_01_PROMPTS.md`](google-flow/part-01/GOOGLE_FLOW_PART_01_PROMPTS.md) & [`google-flow/part-01/EDIT_ORDER_VEO3_PART_01.md`](google-flow/part-01/EDIT_ORDER_VEO3_PART_01.md)
 - **Buku Narasi & Dialog Lengkap ARC 1 (Part 1 – Part 10):** [`scripts/arc-01/NARASI_DIALOG_FULL_ARC_01.md`](scripts/arc-01/NARASI_DIALOG_FULL_ARC_01.md)
 - **Buku Narasi & Dialog Lengkap ARC 2 (Part 11 – Part 20):** [`scripts/arc-02/NARASI_DIALOG_FULL_ARC_02.md`](scripts/arc-02/NARASI_DIALOG_FULL_ARC_02.md)
 - **Naskah Lengkap + Prompt Kamera & I2V per Part:** [`scripts/arc-01/`](scripts/arc-01/) & [`scripts/arc-02/`](scripts/arc-02/)

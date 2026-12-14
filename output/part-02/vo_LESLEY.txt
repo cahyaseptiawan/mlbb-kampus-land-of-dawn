@@ -3,14 +3,14 @@ Total Baris: 3
 PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
 ================================================================
 
-[03] (SCENE 2: ESKALASI — PERLAWANAN LESLEY & TIPU DAYA ALICE (`0:12 – 1:12`))
+[04] (SCENE 2: ESKALASI — PERLAWANAN LESLEY, TIPU DAYA ALICE & ANCAMAN KE CHOU (`0:20 – 1:11`))
      Arahan Emosi : lantang, tenang namun menusuk
-     Teks VO      : Saya mengikuti tes beasiswa murni dan punya salinan nilai resmi dari sekolah! Kalau kampus ini menuduh saya memalsukan berkas—**tunjukkan buktinya sekarang di depan semua orang!**
+     Teks VO      : Saya lulus tes beasiswa murni dan punya nilai resmi! Kalau kampus ini menuduh saya memalsukan berkas—tunjukkan buktinya sekarang!
 
-[12] (SCENE 4: CLIFFHANGER — HADANGAN GUSION DI KORIDOR SEPI (`1:55 – 2:25`)) [EFEK: LIGHT REVERB / SUARA HATI - MULUT TERTUTUP]
-     Arahan Emosi : echo tipis, bergetar
+[15] (SCENE 4: CLIFFHANGER — HADANGAN GUSION DI KORIDOR SEPI (`1:48 – 2:25`)) [EFEK: LIGHT REVERB / SUARA HATI - MULUT TERTUTUP]
+     Arahan Emosi : echo tipis, bergetar cemas
      Teks VO      : Tiga hari... bagaimana caranya aku mencari bukti di kampus sebesar ini sendirian?
 
-[14] (SCENE 4: CLIFFHANGER — HADANGAN GUSION DI KORIDOR SEPI (`1:55 – 2:25`))
-     Arahan Emosi : terkejut, mendongak
+[17] (SCENE 4: CLIFFHANGER — HADANGAN GUSION DI KORIDOR SEPI (`1:48 – 2:25`))
+     Arahan Emosi : terkejut, mendongak cepat
      Teks VO      : Gusion?! Apa ini?!

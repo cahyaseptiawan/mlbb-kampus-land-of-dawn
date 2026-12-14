@@ -3,6 +3,6 @@ Total Baris: 1
 PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
 ================================================================
 
-[09] (SCENE 3: THE TURN — INTERVENSI PAK TIGREAL & MIYA (`1:12 – 1:55`))
-     Arahan Emosi : tenang, tegas, berwibawa
-     Teks VO      : Benar, Bu. Sebagai Ketua BEM, saya menyaksikan sendiri data awal Lesley Vance sudah lolos verifikasi sistem minggu lalu. Jika ada kejanggalan baru pagi ini, **Lesley berhak mendapat waktu tiga hari** untuk membuktikan dirinya tidak bersalah.
+[12] (SCENE 3: THE TURN — INTERVENSI PAK TIGREAL & MIYA (`1:11 – 1:48`))
+     Arahan Emosi : tenang, jernih, tegas berwibawa
+     Teks VO      : Benar, Bu. Sebagai Ketua BEM, saya menyaksikan data Lesley lolos verifikasi minggu lalu. Lesley berhak mendapat tiga hari untuk pembuktian!

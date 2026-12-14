@@ -1,16 +1,20 @@
 === FILE VO TERPISAH: ALICE (PART-02) ===
-Total Baris: 3
+Total Baris: 4
 PENTING: Gunakan 1 model suara khusus untuk file ini saja agar tidak tertukar.
 ================================================================
 
-[04] (SCENE 2: ESKALASI — PERLAWANAN LESLEY & TIPU DAYA ALICE (`0:12 – 1:12`))
-     Arahan Emosi : suara lembut manis tapi menusuk
-     Teks VO      : Aduh, Nak Lesley... jangan emosi dulu. Ibu tahu pasti berat bagi keluarga kurang mampu untuk masuk ke sini. Tapi demi menjaga nama baik Yayasan Paxley, lebih baik kamu **mengundurkan diri baik-baik hari ini**, sebelum kami laporkan ke polisi.
+[05] (SCENE 2: ESKALASI — PERLAWANAN LESLEY, TIPU DAYA ALICE & ANCAMAN KE CHOU (`0:20 – 1:11`))
+     Arahan Emosi : suara lembut manis pura-pura kasihan
+     Teks VO      : Aduh, Nak Lesley... jangan emosi dulu. Ibu tahu pasti berat bagi keluarga kurang mampu untuk masuk ke kampus ini.
 
-[06] (SCENE 2: ESKALASI — PERLAWANAN LESLEY & TIPU DAYA ALICE (`0:12 – 1:12`))
-     Arahan Emosi : senyum tipis menajam
+[06] (SCENE 2: ESKALASI — PERLAWANAN LESLEY, TIPU DAYA ALICE & ANCAMAN KE CHOU (`0:20 – 1:11`))
+     Arahan Emosi : tetap tersenyum tapi menusuk tajam
+     Teks VO      : Demi menjaga nama baik Yayasan Paxley, lebih baik kamu mengundurkan diri baik-baik hari ini... sebelum kami laporkan ke polisi.
+
+[08] (SCENE 2: ESKALASI — PERLAWANAN LESLEY, TIPU DAYA ALICE & ANCAMAN KE CHOU (`0:20 – 1:11`))
+     Arahan Emosi : senyum tipis membeku dingin
      Teks VO      : Mahasiswa baru di barisan tengah... kamu mau berkas beasiswamu ikut diperiksa juga?
 
-[10] (SCENE 3: THE TURN — INTERVENSI PAK TIGREAL & MIYA (`1:12 – 1:55`))
-     Arahan Emosi : senyum kaku menahan kesal
-     Teks VO      : Baiklah... kalau Pak Tigreal dan Ketua BEM bersikeras. **Tiga hari.** Jika dalam tiga hari kamu tidak bisa membawa bukti kuat, Lesley Vance... kamu keluar dari kampus ini selamanya.
+[13] (SCENE 3: THE TURN — INTERVENSI PAK TIGREAL & MIYA (`1:11 – 1:48`))
+     Arahan Emosi : senyum kaku menahan geram
+     Teks VO      : Baiklah, kalau Pak Tigreal dan Ketua BEM bersikeras. Tiga hari! Jika gagal membawa bukti kuat, Lesley Vance... kamu keluar selamanya!

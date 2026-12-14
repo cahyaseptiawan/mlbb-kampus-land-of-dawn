@@ -40,7 +40,7 @@
   - **[VO: LESLEY]** *(tajam, tegas)*: "Dan kalau punya uang sebanyak itu... tolong beli sedikit sopan santun."
 - **Prompt Gambar (Klip 1A — Insert Shot, 9:16):**
   ```text
-  Dramatic low-angle close-up insert shot of a vintage black DSLR camera resting on a polished cream marble university corridor floor next to a spilled iced coffee cup and scattered white paper documents, slight scuff on the lens rim, blurred background of prestigious modern university corridor, morning sunlight, high-budget semi-realistic 3D anime cinematic style, crisp 4K detail, vertical 9:16 framing, no hands, no people, no text.
+  Dramatic low-angle close-up insert shot of a vintage black DSLR camera resting on a polished cream marble university corridor floor next to a spilled iced coffee cup and scattered white paper documents, slight scuff on the lens rim, blurred background of prestigious modern university corridor, morning sunlight, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, crisp 4K detail, vertical 9:16 framing, no hands, no people, no text.
   ```
 - **Prompt Video (Klip 1A — I2V, 3 dtk):**
   ```text
@@ -48,7 +48,7 @@
   ```
 - **Prompt Gambar (Klip 1B — Close-Up Gusion, 9:16):**
   ```text
-  Medium close-up portrait of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt with a fresh coffee stain on the chest, standing in a bright prestigious university corridor, cold arrogant expression, shallow depth of field, high-budget semi-realistic 3D anime cinematic style, crisp 4K detail, vertical 9:16 framing.
+  Medium close-up portrait of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt with a fresh coffee stain on the chest, standing in a bright prestigious university corridor, cold arrogant expression, shallow depth of field, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, crisp 4K detail, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1B — I2V, 4 dtk):**
   ```text
@@ -56,7 +56,7 @@
   ```
 - **Prompt Gambar (Klip 1C — Close-Up Lesley, 9:16):**
   ```text
-  Medium close-up portrait of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest, fierce determined expression, standing in a bright prestigious university corridor, shallow depth of field, high-budget semi-realistic 3D anime cinematic style, crisp 4K detail, vertical 9:16 framing.
+  Medium close-up portrait of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest, fierce determined expression, standing in a bright prestigious university corridor, shallow depth of field, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, crisp 4K detail, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1C — I2V, 3 dtk):**
   ```text
@@ -80,7 +80,7 @@
   - **[VO: LESLEY (BATIN)]** *(efek echo tipis, lembut namun bertekad)*: "Tenang aja, Harley... Kakak pasti jaga beasiswa ini. Ayah... akhirnya aku sampai di tempat terakhir Ayah bekerja sebelum kecelakaan lima tahun lalu. Aku janji, aku akan cari tahu apa yang sebenarnya disembunyikan kampus ini."
 - **Prompt Gambar (Klip 2A — Lesley di Gerbang, 9:16):**
   ```text
-  Medium shot of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest, dark navy pleated knee-length skirt, worn brown crossbody messenger bag, and a vintage black DSLR camera hanging around her neck, standing calmly in front of the grand white marble pillars of Land of Dawn University main gate, luxury black sedan blurred in background, crisp morning sunlight, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium shot of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest, dark navy pleated knee-length skirt, worn brown crossbody messenger bag, and a vintage black DSLR camera hanging around her neck, standing calmly in front of the grand white marble pillars of Land of Dawn University main gate, luxury black sedan blurred in background, crisp morning sunlight, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2A — I2V, 5 dtk):**
   ```text
@@ -88,7 +88,7 @@
   ```
 - **Prompt Gambar (Klip 2C — Close-Up Lesley Menatap Gedung, 9:16):**
   ```text
-  Close-up side-three-quarter portrait of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera strap around her neck, looking slightly upward with a serious melancholic expression, sunlit prestige university building facade softly blurred behind her, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Close-up side-three-quarter portrait of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera strap around her neck, looking slightly upward with a serious melancholic expression, sunlit prestige university building facade softly blurred behind her, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2C — I2V, 5 dtk):**
   ```text
@@ -117,7 +117,7 @@
   - **[VO: LESLEY]** *(menepis tegas, suara bergetar marah)*: "Simpan uangmu! Kamera ini peninggalan ayahku—nggak semua hal di dunia ini bisa kamu beli pakai isi dompetmu!"
 - **Prompt Gambar (Klip 3D — Gusion Menyodorkan Uang, 9:16):**
   ```text
-  Medium close-up of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt with a coffee stain, holding out a neat stack of crisp paper banknotes in his right hand with a dismissive smirk, bright university corridor background softly blurred, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt with a coffee stain, holding out a neat stack of crisp paper banknotes in his right hand with a dismissive smirk, bright university corridor background softly blurred, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3D — I2V, 5 dtk):**
   ```text
@@ -125,7 +125,7 @@
   ```
 - **Prompt Gambar (Klip 3F — Reaksi Kaget Halus Gusion, 9:16):**
   ```text
-  Close-up portrait of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, subtle surprised flicker in his ice-blue eyes as his arrogant smirk disappears into stunned silence, university corridor blurred behind him, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Close-up portrait of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, subtle surprised flicker in his ice-blue eyes as his arrogant smirk disappears into stunned silence, university corridor blurred behind him, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3F — I2V, 4 dtk):**
   ```text
@@ -150,7 +150,7 @@
   - **[VO: LESLEY]** *(tertegun, suara pelan tajam)*: "Tunggu... tadi kamu bilang nama belakangnya... **Paxley**?"
 - **Prompt Gambar (Klip 4A — Chou Ceria, 9:16):**
   ```text
-  Medium close-up of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright energetic dark-brown eyes, friendly confident grin, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt, holding out a white paper folder helpfully in a sunlit modern university corridor, shallow depth of field, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright energetic dark-brown eyes, friendly confident grin, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt, holding out a white paper folder helpfully in a sunlit modern university corridor, shallow depth of field, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 4A — I2V, 4 dtk):**
   ```text
@@ -183,7 +183,7 @@
   - **[VO: NARATOR]** *(nada mendesak, *cliffhanger*)*: "Baru satu jam menginjak kampus ini, siapa yang menjebak Lesley?!"
 - **Prompt Gambar (Klip 5A — Aamon di Podium, 9:16):**
   ```text
-  Medium close-up of Aamon, 26-year-old tall aristocratic East Asian male chairman with neatly swept-back dark ash-brown hair and sharp cold steel-blue eyes, stoic expression, wearing a bespoke midnight-blue three-piece business suit, crisp white dress shirt, dark silk tie, and a distinctive gleaming silver sword-shaped lapel pin on his left collar, standing at a dark wooden podium with a sleek microphone inside a luxury university auditorium stage, dramatic warm spotlights behind him, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Aamon, 26-year-old tall aristocratic East Asian male chairman with neatly swept-back dark ash-brown hair and sharp cold steel-blue eyes, stoic expression, wearing a bespoke midnight-blue three-piece business suit, crisp white dress shirt, dark silk tie, and a distinctive gleaming silver sword-shaped lapel pin on his left collar, standing at a dark wooden podium with a sleek microphone inside a luxury university auditorium stage, dramatic warm spotlights behind him, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 5A — I2V, 4 dtk):**
   ```text
@@ -191,7 +191,7 @@
   ```
 - **Prompt Gambar (Klip 5B — Insert Pin Pedang Perak, 9:16):**
   ```text
-  Extreme macro close-up insert shot of a distinctive gleaming silver sword-shaped metallic lapel pin pinned on the left collar of a midnight-blue wool luxury suit jacket, catching a sharp dramatic spotlight glint, shallow depth of field, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing, no face, no text.
+  Extreme macro close-up insert shot of a distinctive gleaming silver sword-shaped metallic lapel pin pinned on the left collar of a midnight-blue wool luxury suit jacket, catching a sharp dramatic spotlight glint, shallow depth of field, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing, no face, no text.
   ```
 - **Prompt Video (Klip 5B — I2V, 3 dtk):**
   ```text
@@ -199,7 +199,7 @@
   ```
 - **Prompt Gambar (Klip 5E-3 — Senyum Licik Alice, 9:16):**
   ```text
-  Tight close-up portrait of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes, burgundy lipstick, wearing a tailored crimson-and-black designer blazer suit and dark pearl drop earrings, standing in the soft dim spotlight of a grand auditorium stage, subtle calculating sly smile curving her lips, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Tight close-up portrait of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes, burgundy lipstick, wearing a tailored crimson-and-black designer blazer suit and dark pearl drop earrings, standing in the soft dim spotlight of a grand auditorium stage, subtle calculating sly smile curving her lips, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 5E-3 — I2V, 3 dtk):**
   ```text

@@ -35,7 +35,7 @@
   - **[VO: NARATOR]** *(tajam, cepat)*: "Seketika, seribu pasang mata menatap tajam ke arah Lesley. Bagi anak konglomerat di ruangan ini, anak beasiswa yang dituduh curang adalah tontonan paling memalukan."
 - **Prompt Gambar (Klip 1C — Lesley Diterpa Sorotan Lampu, 9:16):**
   ```text
-  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera strap around her neck, standing tall and defiant in the aisle of a massive luxury university auditorium, dramatic bright spotlight hitting her face while blurred seated students stare from behind, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera strap around her neck, standing tall and defiant in the aisle of a massive luxury university auditorium, dramatic bright spotlight hitting her face while blurred seated students stare from behind, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1C — I2V, 4 dtk):**
   ```text
@@ -62,7 +62,7 @@
   - **[VO: NARATOR]** *(mencekam)*: "Chou langsung terdiam kaku. Di bawah senyum manis Wakil Rektor Alice, satu kalimat saja cukup untuk menghancurkan masa depan siapa pun di ruangan itu."
 - **Prompt Gambar (Klip 2B — Alice Berpura-pura Bijak, 9:16):**
   ```text
-  Medium close-up of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes, burgundy lipstick, subtle manipulative gentle smile, wearing a tailored crimson-and-black designer blazer suit, black silk blouse, and dark pearl drop earrings, standing calmly at a luxury university auditorium stage microphone, warm dramatic stage spotlights behind her, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes, burgundy lipstick, subtle manipulative gentle smile, wearing a tailored crimson-and-black designer blazer suit, black silk blouse, and dark pearl drop earrings, standing calmly at a luxury university auditorium stage microphone, warm dramatic stage spotlights behind her, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2B — I2V, 5 dtk):**
   ```text
@@ -70,7 +70,7 @@
   ```
 - **Prompt Gambar (Klip 2C — Chou Protes di Kursi Aula, 9:16):**
   ```text
-  Medium close-up of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright energetic dark-brown eyes, indignant determined expression, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt, standing up abruptly from dark-red velvet auditorium seats surrounded by blurred shocked freshmen, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright energetic dark-brown eyes, indignant determined expression, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt, standing up abruptly from dark-red velvet auditorium seats surrounded by blurred shocked freshmen, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2C — I2V, 4 dtk):**
   ```text
@@ -97,7 +97,7 @@
   - **[VO: NARATOR]** *(membangun harapan)*: "Untuk pertama kalinya, tameng kekuasaan Alice tertahan. Namun waktu tiga hari... sangat singkat untuk melawan seseorang yang memegang kendali di dalam kampus."
 - **Prompt Gambar (Klip 3A — Pak Tigreal Tegas, 9:16):**
   ```text
-  Medium close-up of Tigreal, 43-year-old broad-shouldered authoritative male professor with neat short brown hair, neatly trimmed short beard, firm honest eyes, wearing a crisp white dress shirt, dark brown tweed vest, navy tie, and holding a leather clipboard firmly, standing upright on the side of a grand university auditorium stage under warm spotlights, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Tigreal, 43-year-old broad-shouldered authoritative male professor with neat short brown hair, neatly trimmed short beard, firm honest eyes, wearing a crisp white dress shirt, dark brown tweed vest, navy tie, and holding a leather clipboard firmly, standing upright on the side of a grand university auditorium stage under warm spotlights, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3A — I2V, 5 dtk):**
   ```text
@@ -105,7 +105,7 @@
   ```
 - **Prompt Gambar (Klip 3B — Miya Ketua BEM, 9:16):**
   ```text
-  Medium close-up of Miya, 21-year-old graceful East Asian female student council president with long straight pale silver-blue hair tied half-up with a dark ribbon, calm clear blue eyes, wearing a tailored light-blue and white student council blazer with a gold president badge, standing composed inside a prestigious university auditorium with warm lighting, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Miya, 21-year-old graceful East Asian female student council president with long straight pale silver-blue hair tied half-up with a dark ribbon, calm clear blue eyes, wearing a tailored light-blue and white student council blazer with a gold president badge, standing composed inside a prestigious university auditorium with warm lighting, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3B — I2V, 5 dtk):**
   ```text
@@ -131,7 +131,7 @@
   - **[VO: NARATOR]** *(misterius, menggantung)*: "Bantuan dari musuh sendiri... atau justru jebakan baru dari Keluarga Paxley?!"
 - **Prompt Gambar (Klip 4B — Insert Tangan Gusion Menyodorkan Amplop, 9:16):**
   ```text
-  Close-up insert shot of a male student's hand wearing a sleek silver wristwatch and dark navy gold-trimmed blazer cuff extending a crisp sealed white envelope stamped with a small blue digital barcode forward into frame, bright sunlit university marble corridor blurred in background, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing, anatomically accurate five fingers.
+  Close-up insert shot of a male student's hand wearing a sleek silver wristwatch and dark navy gold-trimmed blazer cuff extending a crisp sealed white envelope stamped with a small blue digital barcode forward into frame, bright sunlit university marble corridor blurred in background, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing, anatomically accurate five fingers.
   ```
 - **Prompt Video (Klip 4B — I2V, 4 dtk):**
   ```text
@@ -139,7 +139,7 @@
   ```
 - **Prompt Gambar (Klip 4C — Gusion Dingin di Koridor, 9:16):**
   ```text
-  Medium close-up three-quarter portrait of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, glancing slightly sideways with a cool guarded expression in a quiet sunlit university marble corridor, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up three-quarter portrait of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, glancing slightly sideways with a cool guarded expression in a quiet sunlit university marble corridor, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 4C — I2V, 5 dtk):**
   ```text

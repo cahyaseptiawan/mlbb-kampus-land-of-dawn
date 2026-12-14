@@ -35,7 +35,7 @@
   - **[VO: NARATOR]** *(mencekam)*: "Aamon tidak menjawab. Ia hanya melangkah pergi meninggalkan ribuan tanda tanya di kepala Lesley."
 - **Prompt Gambar (Klip 1B — Lesley Menantang Aamon, 9:16):**
   ```text
-  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye blazing with fearless defiance, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera around her neck, standing in a high quiet sunlit university upper corridor with tall glass windows, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye blazing with fearless defiance, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera around her neck, standing in a high quiet sunlit university upper corridor with tall glass windows, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1B — I2V, 5 dtk):**
   ```text
@@ -58,7 +58,7 @@
   - **[VO: NARATOR]** *(hangat berubah misterius)*: "Malam itu, untuk pertama kalinya Lesley merasakan hangatnya punya teman di kampus ini. Tapi peringatan dingin Aamon masih terus menghantui pikirannya."
 - **Prompt Gambar (Klip 2C — Senyum Hangat Pertama Lesley, 9:16):**
   ```text
-  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye softened into a genuinely warm radiant smile, wearing a neat white collared shirt under a light beige knitted vest, seated at a bright university cafeteria table with warm late-afternoon sunlight, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye softened into a genuinely warm radiant smile, wearing a neat white collared shirt under a light beige knitted vest, seated at a bright university cafeteria table with warm late-afternoon sunlight, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2C — I2V, 4 dtk):**
   ```text
@@ -82,7 +82,7 @@
   - **[VO: NARATOR]** *(misterius)*: "Baru saja Lesley mulai mempercayai Gusion—petunjuk baru justru kembali menyeret Keluarga Paxley ke pusaran misteri lima tahun lalu!"
 - **Prompt Gambar (Klip 3A — Insert Kardus Kosong di Sorot Senter, 9:16):**
   ```text
-  Dramatic high-angle close-up insert shot looking inside an opened dusty brown cardboard archive box with a printed label "ARCHIVE - VANCE" on the outside rim, completely empty inside with only faint rectangular dust outlines where missing folders used to sit, illuminated by a focused cool flashlight beam in a dark university storage room, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing, no hands.
+  Dramatic high-angle close-up insert shot looking inside an opened dusty brown cardboard archive box with a printed label "ARCHIVE - VANCE" on the outside rim, completely empty inside with only faint rectangular dust outlines where missing folders used to sit, illuminated by a focused cool flashlight beam in a dark university storage room, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing, no hands.
   ```
 - **Prompt Video (Klip 3A — I2V, 4 dtk):**
   ```text
@@ -107,7 +107,7 @@
   - **[VO: NARATOR]** *(penutup hype Arc 1 → Arc 2!)*: "Arc 1 resmi berakhir! Badai cinta segitiga dan perang bangsawan akan segera dimulai di **Arc 2 — Part 11!**"
 - **Prompt Gambar (Klip 4B — Teaser Perdana Guinevere, 9:16):**
   ```text
-  Medium close-up of Guinevere, 20-year-old aristocratic East Asian female university student with long voluminous wavy strawberry-blonde hair, striking emerald-green eyes, elegant confident haughty smile, wearing a luxury rose-pink and gold-trimmed designer tweed jacket over a white silk blouse and delicate pearl necklace, holding a sleek smartphone near her ear in a bright gleaming luxury airport arrival lounge at night, bokeh golden lights behind her, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Guinevere, 20-year-old aristocratic East Asian female university student with long voluminous wavy strawberry-blonde hair, striking emerald-green eyes, elegant confident haughty smile, wearing a luxury rose-pink and gold-trimmed designer tweed jacket over a white silk blouse and delicate pearl necklace, holding a sleek smartphone near her ear in a bright gleaming luxury airport arrival lounge at night, bokeh golden lights behind her, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 4B — I2V, 5 dtk):**
   ```text

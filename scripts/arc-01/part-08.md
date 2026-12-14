@@ -32,7 +32,7 @@
   - **[VO: NARATOR]** *(cepat)*: "Dengan dua tendangan cepat, Chou langsung memukul mundur para preman—tetapi salah satu dari mereka berhasil menyambar flashdisk dari tas Alucard dan kabur!"
 - **Prompt Gambar (Klip 1A — Chou Kuda-Kuda di Parkiran Malam, 9:16):**
   ```text
-  Medium close-up of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright dark-brown eyes burning with fearless energy, confident heroic smirk, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt, poised in a sharp martial arts defensive stance inside a dimly lit concrete university parking garage at night under crisp overhead lights, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright dark-brown eyes burning with fearless energy, confident heroic smirk, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt, poised in a sharp martial arts defensive stance inside a dimly lit concrete university parking garage at night under crisp overhead lights, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1A — I2V, 3 dtk):**
   ```text
@@ -54,7 +54,7 @@
   - **[VO: ALUCARD]** *(mengangguk mantap)*: "Tersimpan aman di tiga server cloud. Biarkan saja Alice tidur nyenyak malam ini... biar besok kejutannya makin terasa."
 - **Prompt Gambar (Klip 2B — Alucard Tersenyum Cerdas, 9:16):**
   ```text
-  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes with a clever relaxed glint, calm confident smile, wearing a fitted dark brown leather jacket over a charcoal henley shirt and campus press lanyard badge, standing calmly in a night concrete parking garage holding a glowing smartphone steady in one hand, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes with a clever relaxed glint, calm confident smile, wearing a fitted dark brown leather jacket over a charcoal henley shirt and campus press lanyard badge, standing calmly in a night concrete parking garage holding a glowing smartphone steady in one hand, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2B — I2V, 5 dtk):**
   ```text
@@ -77,7 +77,7 @@
   - **[VO: LESLEY]** *(suara pelan, dingin menusuk)*: "Flashdisk umpanmu maksudnya? Dengar baik-baik, Kak. Sepuluh menit lagi video ini diputar di depan Pak Tigreal, Ketua BEM, dan Yayasan. Kamu cuma punya satu pilihan: **akui siapa yang menyuruhmu**, atau masuk penjara sendirian jadi tumbal Wakil Rektor!"
 - **Prompt Gambar (Klip 3C — Lesley Penuh Kendali, 9:16):**
   ```text
-  Tight close-up portrait of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye gleaming with calm fierce confidence, wearing a neat white collared shirt under a light beige knitted vest, subtle cold composed half-smile in a bright morning university marble corridor, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Tight close-up portrait of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye gleaming with calm fierce confidence, wearing a neat white collared shirt under a light beige knitted vest, subtle cold composed half-smile in a bright morning university marble corridor, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3C — I2V, 5 dtk):**
   ```text
@@ -100,7 +100,7 @@
   - **[VO: NARATOR]** *(menggantung panas)*: "Alice tidak sadar... jebakan balik terbesar baru saja siap meledak di ruang sidang!"
 - **Prompt Gambar (Klip 4A — Alice Percaya Diri di Meja Sidang, 9:16):**
   ```text
-  Medium close-up of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes gleaming with smug triumph, burgundy lipstick, wearing a tailored crimson-and-black designer blazer suit and dark pearl drop earrings, sitting behind a dark walnut conference table in a formal university committee room with sunlight streaming through venetian blinds, resting one hand beside a small black USB drive and wooden gavel, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes gleaming with smug triumph, burgundy lipstick, wearing a tailored crimson-and-black designer blazer suit and dark pearl drop earrings, sitting behind a dark walnut conference table in a formal university committee room with sunlight streaming through venetian blinds, resting one hand beside a small black USB drive and wooden gavel, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 4A — I2V, 5 dtk):**
   ```text

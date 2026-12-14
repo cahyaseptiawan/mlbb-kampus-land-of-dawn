@@ -37,8 +37,8 @@ Agar penonton langsung paham mana yang **Narasi (Pencerita)** dan mana yang **Di
 Tempelkan blok gaya ini di setiap prompt gambar/video agar estetika dari Part 1 sampai Part 70 terasa seperti satu studio produksi:
 
 ```text
-GLOBAL STYLE LOCK:
-High-budget semi-realistic 3D anime cinematic style inspired by modern East Asian university dramas, crisp 4K detail, natural skin texture, expressive eyes, realistic campus lighting, shallow depth of field, vertical 9:16 framing, consistent character proportions, zero morphing.
+GLOBAL STYLE LOCK (LIVE-ACTION C-DRAMA):
+100% photorealistic live-action Chinese/East Asian university television drama cinematography, real human actors and actresses, natural human skin texture with realistic pores, real fabric and hair physics, shot on ARRI Alexa 35mm cinema camera, natural cinematic campus lighting, shallow depth of field, vertical 9:16 framing, NOT anime, NOT 3D render, NOT CGI, NOT cartoon, zero morphing.
 ```
 
 ---
@@ -54,7 +54,7 @@ High-budget semi-realistic 3D anime cinematic style inspired by modern East Asia
   ```
 - **Prompt Generate Master Reference (Turnaround Sheet — Buat Pertama Kali):**
   ```text
-  Character design turnaround sheet of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest, dark navy pleated knee-length skirt, brown leather sneakers, and a vintage black DSLR camera around her neck. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style, ultra-sharp 4K reference sheet, no text, no watermark.
+  Character design turnaround sheet of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest, dark navy pleated knee-length skirt, brown leather sneakers, and a vintage black DSLR camera around her neck. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, consistent facial features, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, ultra-sharp 4K reference sheet, no text, no watermark.
   ```
 
 ---
@@ -68,7 +68,7 @@ High-budget semi-realistic 3D anime cinematic style inspired by modern East Asia
   ```
 - **Prompt Generate Master Reference (Turnaround Sheet):**
   ```text
-  Character design turnaround sheet of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, slim black trousers, black leather shoes, and a sleek silver wristwatch. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, consistent facial features, high-budget semi-realistic 3D anime cinematic style, ultra-sharp 4K reference sheet, no text, no watermark.
+  Character design turnaround sheet of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, slim black trousers, black leather shoes, and a sleek silver wristwatch. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, consistent facial features, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, ultra-sharp 4K reference sheet, no text, no watermark.
   ```
 
 ---
@@ -82,7 +82,7 @@ High-budget semi-realistic 3D anime cinematic style inspired by modern East Asia
   ```
 - **Prompt Generate Master Reference (Turnaround Sheet):**
   ```text
-  Character design turnaround sheet of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright energetic dark-brown eyes, friendly confident expression, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt, black athletic joggers, and white sneakers. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, high-budget semi-realistic 3D anime cinematic style, ultra-sharp 4K reference sheet, no text, no watermark.
+  Character design turnaround sheet of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright energetic dark-brown eyes, friendly confident expression, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt, black athletic joggers, and white sneakers. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, ultra-sharp 4K reference sheet, no text, no watermark.
   ```
 
 ---
@@ -96,7 +96,7 @@ High-budget semi-realistic 3D anime cinematic style inspired by modern East Asia
   ```
 - **Prompt Generate Master Reference (Turnaround Sheet):**
   ```text
-  Character design turnaround sheet of Aamon, 26-year-old tall aristocratic East Asian male chairman with neatly swept-back dark ash-brown hair and sharp cold steel-blue eyes, stoic expression, wearing a bespoke midnight-blue three-piece business suit, crisp white dress shirt, dark silk tie, black dress shoes, and a distinctive gleaming silver sword-shaped lapel pin on his left collar. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, high-budget semi-realistic 3D anime cinematic style, ultra-sharp 4K reference sheet, no text, no watermark.
+  Character design turnaround sheet of Aamon, 26-year-old tall aristocratic East Asian male chairman with neatly swept-back dark ash-brown hair and sharp cold steel-blue eyes, stoic expression, wearing a bespoke midnight-blue three-piece business suit, crisp white dress shirt, dark silk tie, black dress shoes, and a distinctive gleaming silver sword-shaped lapel pin on his left collar. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, ultra-sharp 4K reference sheet, no text, no watermark.
   ```
 
 ---
@@ -110,7 +110,7 @@ High-budget semi-realistic 3D anime cinematic style inspired by modern East Asia
   ```
 - **Prompt Generate Master Reference (Turnaround Sheet):**
   ```text
-  Character design turnaround sheet of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes, burgundy lipstick, subtle composed smile, wearing a tailored crimson-and-black designer blazer suit, black silk blouse, pencil skirt, black heels, and dark pearl drop earrings. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, high-budget semi-realistic 3D anime cinematic style, ultra-sharp 4K reference sheet, no text, no watermark.
+  Character design turnaround sheet of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes, burgundy lipstick, subtle composed smile, wearing a tailored crimson-and-black designer blazer suit, black silk blouse, pencil skirt, black heels, and dark pearl drop earrings. Three full-body views: front view, side profile view, and three-quarter view. Neutral studio grey background, even soft lighting, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, ultra-sharp 4K reference sheet, no text, no watermark.
   ```
 
 ---
@@ -155,21 +155,21 @@ Generate 1 gambar referensi untuk tiap lokasi di `assets/locations/` agar latar 
 
 1. **`LOC_GERBANG_KAMPUS.png` (Gerbang Universitas Land of Dawn):**
    ```text
-   Grand modern-classical prestige university main gate with towering white marble pillars, ornate dark iron gates, a prominent gold crest reading "LAND OF DAWN UNIVERSITY", luxury black sedans passing by, manicured cherry-blossom lined walkway, bright crisp morning sunlight, vertical 9:16 cinematic background, high-budget 3D anime realism, no people.
+   Grand modern-classical prestige university main gate with towering white marble pillars, ornate dark iron gates, a prominent gold crest reading "LAND OF DAWN UNIVERSITY", luxury black sedans passing by, manicured cherry-blossom lined walkway, bright crisp morning sunlight, vertical 9:16 cinematic background, 100% photorealistic live-action location photograph shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, no people.
    ```
 2. **`LOC_KORIDOR_KAMPUS.png` (Koridor Gedung Utama):**
    ```text
-   Prestigious modern university indoor corridor with polished cream marble floors, tall floor-to-ceiling glass windows letting in warm morning sunlight, wooden bulletin boards and sleek blue-and-gold university banners hanging neatly, vertical 9:16 cinematic background, high-budget 3D anime realism, no people.
+   Prestigious modern university indoor corridor with polished cream marble floors, tall floor-to-ceiling glass windows letting in warm morning sunlight, wooden bulletin boards and sleek blue-and-gold university banners hanging neatly, vertical 9:16 cinematic background, 100% photorealistic live-action location photograph shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, no people.
    ```
 3. **`LOC_AULA_BESAR.png` (Aula Besar Ospek & Sidang):**
    ```text
-   Massive luxury university auditorium hall with tiered dark-red velvet seating, grand elevated wooden stage, huge central LED projection screen, ornate navy-and-gold "PAXLEY FOUNDATION" emblem above the stage, dramatic warm spotlighting, vertical 9:16 cinematic background, high-budget 3D anime realism, no people.
+   Massive luxury university auditorium hall with tiered dark-red velvet seating, grand elevated wooden stage, huge central LED projection screen, ornate navy-and-gold "PAXLEY FOUNDATION" emblem above the stage, dramatic warm spotlighting, vertical 9:16 cinematic background, 100% photorealistic live-action location photograph shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, no people.
    ```
 4. **`LOC_RUANG_DISIPLIN.png` (Ruang Sidang Komite Beasiswa / Ruang Pak Tigreal):**
    ```text
-   Formal university committee office room with dark walnut wood paneling, large conference desk covered with neatly stacked student files, tall arched window with venetian blinds casting dramatic daylight streaks, serious academic atmosphere, vertical 9:16 cinematic background, high-budget 3D anime realism, no people.
+   Formal university committee office room with dark walnut wood paneling, large conference desk covered with neatly stacked student files, tall arched window with venetian blinds casting dramatic daylight streaks, serious academic atmosphere, vertical 9:16 cinematic background, 100% photorealistic live-action location photograph shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, no people.
    ```
 5. **`LOC_RUANG_PERS.png` (Ruang UKM Pers Kampus Alucard):**
    ```text
-   Cozy university student press club room filled with corkboards pinned with campus photos, computer monitors, stacked newspapers, camera equipment on shelves, warm afternoon light streaming through windows, vertical 9:16 cinematic background, high-budget 3D anime realism, no people.
+   Cozy university student press club room filled with corkboards pinned with campus photos, computer monitors, stacked newspapers, camera equipment on shelves, warm afternoon light streaming through windows, vertical 9:16 cinematic background, 100% photorealistic live-action location photograph shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, no people.
    ```

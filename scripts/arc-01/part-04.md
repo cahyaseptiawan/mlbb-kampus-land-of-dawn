@@ -32,7 +32,7 @@
   - **[VO: NARATOR]** *(cepat, menegangkan)*: "Lima menit menuju batas waktu klarifikasi—dan seseorang baru saja mengunci Lesley di gudang paling ujung kampus!"
 - **Prompt Gambar (Klip 1A — Lesley Terkunci di Gudang, 9:16):**
   ```text
-  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera around her neck, turning urgently toward a heavy dark metal storage door inside a dimly lit dusty university archive storage room, narrow beam of daylight coming from a high vent, tense anxious expression, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera around her neck, turning urgently toward a heavy dark metal storage door inside a dimly lit dusty university archive storage room, narrow beam of daylight coming from a high vent, tense anxious expression, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1A — I2V, 4 dtk):**
   ```text
@@ -57,7 +57,7 @@
   - **[VO: SENIOR PANITIA]** *(sinis)*: "Jangan banyak tanya, anak beasiswa! Ambil sendiri atau keluar sekarang!"
 - **Prompt Gambar (Klip 2A — Alucard Menutup Laptop, 9:16):**
   ```text
-  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes, wearing a fitted dark brown leather jacket over a charcoal henley shirt and a campus press lanyard badge around his neck, serious alert expression leaning slightly over a desk with computer monitors in the warm afternoon light of the student press club room, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes, wearing a fitted dark brown leather jacket over a charcoal henley shirt and a campus press lanyard badge around his neck, serious alert expression leaning slightly over a desk with computer monitors in the warm afternoon light of the student press club room, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2A — I2V, 4 dtk):**
   ```text
@@ -82,7 +82,7 @@
   - **[VO: LESLEY]** *(terkejut, napas lega)*: "Gusion?! Kamu yang buka pintunya?"
 - **Prompt Gambar (Klip 3D — Gusion Membuka Pintu Gudang, 9:16):**
   ```text
-  Medium close-up of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, standing in the bright sunlit doorway of a dim storage room looking inside with a cool slightly exasperated expression, dramatic backlighting rim light on his hair and shoulders, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, standing in the bright sunlit doorway of a dim storage room looking inside with a cool slightly exasperated expression, dramatic backlighting rim light on his hair and shoulders, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3D — I2V, 5 dtk):**
   ```text
@@ -110,7 +110,7 @@
   - **[VO: NARATOR]** *(tegang, memotong)*: "Bukti lima tahun lalu ada tepat di depan mata Lesley... akankah mereka ketahuan sebelum sempat membukanya?!"
 - **Prompt Gambar (Klip 4B — Insert Kardus Arsip Vance, 9:16):**
   ```text
-  Dramatic close-up insert shot of a dusty aged brown cardboard archive box sitting on a dark metal shelf in a dimly lit university storage room, with a clean printed white paper label taped to the front reading "ARCHIVE - VANCE", illuminated by a sharp shaft of sunlight from an open doorway, floating fine dust motes in the light beam, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing, no hands.
+  Dramatic close-up insert shot of a dusty aged brown cardboard archive box sitting on a dark metal shelf in a dimly lit university storage room, with a clean printed white paper label taped to the front reading "ARCHIVE - VANCE", illuminated by a sharp shaft of sunlight from an open doorway, floating fine dust motes in the light beam, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing, no hands.
   ```
 - **Prompt Video (Klip 4B — I2V, 4 dtk):**
   ```text

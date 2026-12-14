@@ -30,7 +30,7 @@
   - **[VO: NARATOR]** *(cepat)*: "Hanya selisih dua detik sebelum lampu senter satpam menyapu gudang—Gusion menarik Lesley keluar lewat koridor belakang."
 - **Prompt Gambar (Klip 1A — Insert Tangan Menarik Pergelangan, 9:16):**
   ```text
-  Dramatic close-up insert shot of a young man's hand wearing a sleek silver wristwatch and dark navy gold-trimmed blazer cuff gently but firmly grasping a young woman's white collared shirt sleeve cuff near a dimly lit doorway, shallow depth of field, urgent cinematic movement atmosphere, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing, anatomically accurate hands.
+  Dramatic close-up insert shot of a young man's hand wearing a sleek silver wristwatch and dark navy gold-trimmed blazer cuff gently but firmly grasping a young woman's white collared shirt sleeve cuff near a dimly lit doorway, shallow depth of field, urgent cinematic movement atmosphere, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing, anatomically accurate hands.
   ```
 - **Prompt Video (Klip 1A — I2V, 3 dtk):**
   ```text
@@ -56,7 +56,7 @@
   - **[VO: NARATOR]** *(hangat)*: "Di balik sikap dinginnya, dinding es di antara anak beasiswa dan pewaris Paxley... mulai retak sedikit demi sedikit."
 - **Prompt Gambar (Klip 2C — Lesley Mengusap Kamera, 9:16):**
   ```text
-  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest, holding her vintage black DSLR camera gently in her lap on a quiet shaded wooden bench outside a university garden courtyard, warm afternoon golden sunlight filtering through leaves, soft nostalgic expression, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest, holding her vintage black DSLR camera gently in her lap on a quiet shaded wooden bench outside a university garden courtyard, warm afternoon golden sunlight filtering through leaves, soft nostalgic expression, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2C — I2V, 5 dtk):**
   ```text
@@ -77,7 +77,7 @@
   - **[VO: LESLEY (BATIN)]** *(echo tipis, bingung penuh tanda tanya)*: "Tunggu... pria yang pakai pin pedang perak di sebelah Ayah ini... wajahnya sangat mirip Gusion dan Aamon! Dan di belakangnya tertulis: *'Sahabat Terbaik'*? Kalau Ayah dulu sahabat baik pemimpin Paxley... kenapa sekarang mereka justru ingin menutupi kematian Ayah?!"
 - **Prompt Gambar (Klip 3B — Insert Foto Lama, 9:16):**
   ```text
-  Close-up insert shot of a slightly faded printed vintage photograph resting on a simple wooden desk, showing two warm smiling middle-aged men standing side by side in front of a university construction site, one wearing a midnight-blue suit with a gleaming silver sword lapel pin on his left collar, soft warm lamp lighting, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing, no modern hands blocking photo.
+  Close-up insert shot of a slightly faded printed vintage photograph resting on a simple wooden desk, showing two warm smiling middle-aged men standing side by side in front of a university construction site, one wearing a midnight-blue suit with a gleaming silver sword lapel pin on his left collar, soft warm lamp lighting, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing, no modern hands blocking photo.
   ```
 - **Prompt Video (Klip 3B — I2V, 4 dtk):**
   ```text
@@ -105,7 +105,7 @@
   - **[VO: NARATOR]** *(menusuk emosi)*: "Alice tidak mau menunggu tiga hari! Ia baru saja menyerang titik terlemah Lesley—keluarganya!"
 - **Prompt Gambar (Klip 4A — Harley Pucat Memegang Surat, 9:16):**
   ```text
-  Medium close-up of Harley, 15-year-old East Asian teenage boy with tousled light-brown hair, bright expressive amber eyes currently wide with worry, wearing a neat high-school white shirt with a dark blue sweater vest and red tie, holding an official white university envelope with a red seal inside a cozy modest warmly lit apartment room, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Harley, 15-year-old East Asian teenage boy with tousled light-brown hair, bright expressive amber eyes currently wide with worry, wearing a neat high-school white shirt with a dark blue sweater vest and red tie, holding an official white university envelope with a red seal inside a cozy modest warmly lit apartment room, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 4A — I2V, 4 dtk):**
   ```text

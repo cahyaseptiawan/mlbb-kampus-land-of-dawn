@@ -37,7 +37,7 @@
   - **[VO: ALICE]** *(tertegun kaku)*: "Apa maksudmu?!"
 - **Prompt Gambar (Klip 1B — Lesley Skakmat Alice, 9:16):**
   ```text
-  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye sparkling with cool victorious composure, wearing a neat white collared shirt under a light beige knitted vest, standing straight and confident inside a sunlit formal dark-walnut university committee room, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye sparkling with cool victorious composure, wearing a neat white collared shirt under a light beige knitted vest, standing straight and confident inside a sunlit formal dark-walnut university committee room, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1B — I2V, 5 dtk):**
   ```text
@@ -58,7 +58,7 @@
   - **[VO: ALUCARD]** *(tegas, menekan tombol putar)*: "Dan saya membawa rekaman kamera dashcam pukul enam empat puluh empat pagi di ruang administrasi. Silakan seluruh ruangan melihat siapa pelaku sebenarnya!"
 - **Prompt Gambar (Klip 2A — Gusion Masuk Membawa Bukti, 9:16):**
   ```text
-  Medium close-up of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes shining with cool righteous authority, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, stepping decisively through the open doorway of a sunlit formal university committee room holding an official sealed blue folder, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes shining with cool righteous authority, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, stepping decisively through the open doorway of a sunlit formal university committee room holding an official sealed blue folder, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2A — I2V, 5 dtk):**
   ```text
@@ -84,7 +84,7 @@
   - **[VO: TIGREAL]** *(suara bass menggelegar, mengetuk palu)*: "Keputusan final! Tuduhan terhadap **Lesley Vance dinyatakan tidak terbukti!** Status beasiswa penuhnya dipulihkan hari ini juga, dan tagihan seratus lima puluh juta resmi dibatalkan!"
 - **Prompt Gambar (Klip 3D — Pak Tigreal Memulihkan Beasiswa, 9:16):**
   ```text
-  Medium close-up of Tigreal, 43-year-old broad-shouldered authoritative male professor with neat short brown hair, neatly trimmed short beard, firm honest satisfied eyes, wearing a crisp white dress shirt, dark brown tweed vest, and navy tie, leaning slightly forward at a dark walnut conference desk inside a sunlit formal university committee room delivering a decisive verdict, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Tigreal, 43-year-old broad-shouldered authoritative male professor with neat short brown hair, neatly trimmed short beard, firm honest satisfied eyes, wearing a crisp white dress shirt, dark brown tweed vest, and navy tie, leaning slightly forward at a dark walnut conference desk inside a sunlit formal university committee room delivering a decisive verdict, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3D — I2V, 5 dtk):**
   ```text
@@ -108,7 +108,7 @@
   - **[VO: AAMON]** *(melirik tajam ke kamera tua Lesley)*: "Aku tidak sedang bicara denganmu, Gusion. Ini urusan antara **Yayasan Paxley... dan nama belakang Vance.**"
 - **Prompt Gambar (Klip 4B — Tatapan Tajam Aamon pada Lesley, 9:16):**
   ```text
-  Tight close-up portrait of Aamon, 26-year-old tall aristocratic East Asian male chairman with neatly swept-back dark ash-brown hair and sharp cold steel-blue eyes gazing downward intensely, stoic intimidating presence, wearing a bespoke midnight-blue three-piece business suit, crisp white dress shirt, dark silk tie, and gleaming silver sword-shaped lapel pin strictly on his left collar, inside a formal university committee room with dramatic side lighting, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Tight close-up portrait of Aamon, 26-year-old tall aristocratic East Asian male chairman with neatly swept-back dark ash-brown hair and sharp cold steel-blue eyes gazing downward intensely, stoic intimidating presence, wearing a bespoke midnight-blue three-piece business suit, crisp white dress shirt, dark silk tie, and gleaming silver sword-shaped lapel pin strictly on his left collar, inside a formal university committee room with dramatic side lighting, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 4B — I2V, 4 dtk):**
   ```text

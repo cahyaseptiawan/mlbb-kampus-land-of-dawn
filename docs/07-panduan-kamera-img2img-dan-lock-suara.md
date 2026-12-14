@@ -22,7 +22,7 @@ Using the exact same woman from Image 1 (Lesley, preserving her exact facial str
 Camera angle: Eye-level Medium Close-Up (MCU), 50mm cinematic lens, vertical 9:16 framing.
 Expression & Pose: glaring forward fiercely with firm defiant eyes, mouth slightly parted mid-speech, left hand gripping her camera strap steadily (anatomically accurate five fingers).
 Lighting: crisp morning sunlight from the tall windows in Image 2 with soft rim light on hair, shallow depth of field softly blurring the background.
-Consistency Lock: high-budget semi-realistic 3D anime cinematic style, strictly identical identity and outfit to Image 1, eyepatch stays strictly on right eye, no face drift, no wardrobe change, no extra fingers, no text, no watermark.
+Consistency Lock: 100% photorealistic live-action Chinese campus drama film still, shot on ARRI Alexa 35mm cinema camera, real human skin texture, strictly identical actor face and outfit to Image 1, eyepatch stays strictly on right eye, NOT anime, NOT 3D render, NOT CGI, no face drift, no wardrobe change, no extra fingers, no text, no watermark.
 ```
 
 ### Contoh Siap Pakai (Dialog 2 Orang — Teknik Anti-Glitch *Over-the-Shoulder*):

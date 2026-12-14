@@ -31,7 +31,7 @@
   - **[VO: GUSION]** *(mendengus pendek, dingin)*: "Kalau aku mau menyingkirkanmu, aku nggak perlu repot-repot main di belakang layar."
 - **Prompt Gambar (Klip 1A — Lesley Curiga di Koridor, 9:16):**
   ```text
-  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera around her neck, furrowed brow and guarded suspicious expression in a quiet sunlit university marble corridor, shallow depth of field, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye, fair skin, wearing a neat white collared shirt under a light beige knitted vest and vintage black DSLR camera around her neck, furrowed brow and guarded suspicious expression in a quiet sunlit university marble corridor, shallow depth of field, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1A — I2V, 4 dtk):**
   ```text
@@ -53,7 +53,7 @@
   - **[VO: NARATOR]** *(tenang, membuka misteri)*: "Langkah Gusion menjauh di ujung koridor. Untuk pertama kalinya, Lesley menyadari satu hal: **Gusion mungkin tidak sejalan dengan apa yang terjadi di dalam yayasan keluarganya sendiri.**"
 - **Prompt Gambar (Klip 2A — Gusion Serius di Koridor, 9:16):**
   ```text
-  Medium close-up of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, serious calm expression looking straight ahead in a sunlit prestigious university marble corridor, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, serious calm expression looking straight ahead in a sunlit prestigious university marble corridor, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2A — I2V, 5 dtk):**
   ```text
@@ -80,7 +80,7 @@
   - **[VO: ALUCARD]** *(berdiri cepat, memutar kursi ke arah laptop)*: "Duduk. Kunci pintunya, Chou. Kita cek server CCTV ruang administrasi sekarang."
 - **Prompt Gambar (Klip 3B — Alucard di Ruang Pers, 9:16):**
   ```text
-  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes, wearing a fitted dark brown leather jacket over a charcoal henley shirt and a campus press lanyard badge around his neck, sitting at a cluttered wooden desk with computer monitors and corkboards of campus photos behind him, warm afternoon light streaming through windows, serious guarded expression, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes, wearing a fitted dark brown leather jacket over a charcoal henley shirt and a campus press lanyard badge around his neck, sitting at a cluttered wooden desk with computer monitors and corkboards of campus photos behind him, warm afternoon light streaming through windows, serious guarded expression, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3B — I2V, 5 dtk):**
   ```text
@@ -88,7 +88,7 @@
   ```
 - **Prompt Gambar (Klip 3D — Reaksi Terkejut Serius Alucard, 9:16):**
   ```text
-  Tight close-up portrait of Alucard, 22-year-old East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes widening slightly in serious recognition, wearing a fitted dark brown leather jacket over a charcoal henley shirt, warm afternoon sunlight illuminating half his face inside the student press club room, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Tight close-up portrait of Alucard, 22-year-old East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes widening slightly in serious recognition, wearing a fitted dark brown leather jacket over a charcoal henley shirt, warm afternoon sunlight illuminating half his face inside the student press club room, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3D — I2V, 4 dtk):**
   ```text
@@ -117,7 +117,7 @@
   - **[VO: NARATOR]** *(mencekam, cepat)*: "Kini Lesley tahu siapa yang memburunya. Namun tanpa rekaman CCTV—bagaimana cara mereka membuktikan jebakan itu dalam tiga hari?!"
 - **Prompt Gambar (Klip 4A — Insert Monitor Merah Anti-Glitch, 9:16):**
   ```text
-  Dramatic close-up shot of a sleek dark computer monitor screen inside a dimly lit university press room showing a clean security camera log interface with a glowing red warning box reading "FILE DELETED - 06:45 AM", crisp glowing red light reflecting subtly on the monitor bezel, sharp focus, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing, no hands.
+  Dramatic close-up shot of a sleek dark computer monitor screen inside a dimly lit university press room showing a clean security camera log interface with a glowing red warning box reading "FILE DELETED - 06:45 AM", crisp glowing red light reflecting subtly on the monitor bezel, sharp focus, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing, no hands.
   ```
 - **Prompt Video (Klip 4A — I2V, 4 dtk):**
   ```text
@@ -125,7 +125,7 @@
   ```
 - **Prompt Gambar (Klip 4D — Lesley Tersadar di Cahaya Monitor, 9:16):**
   ```text
-  Tight close-up portrait of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye illuminated by a subtle eerie red screen glow from below, wearing a neat white collared shirt under a light beige knitted vest, stunned fierce realization on her face inside a dim university press room, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Tight close-up portrait of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye illuminated by a subtle eerie red screen glow from below, wearing a neat white collared shirt under a light beige knitted vest, stunned fierce realization on her face inside a dim university press room, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 4D — I2V, 4 dtk):**
   ```text

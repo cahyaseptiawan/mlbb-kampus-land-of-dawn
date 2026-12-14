@@ -8,7 +8,7 @@ Repositori produksi resmi untuk serial drama pendek vertikal (`9:16`) bertema **
 - **Total Episode:** 70 Part (dibagi ke dalam **7 Arc × 10 Part**)
 - **Durasi per Part:** `2:00 – 2:30` (aman masuk YouTube Shorts batas 3 menit & bisa digabung jadi video kompilasi panjang per Arc)
 - **Rasio Video:** Vertikal `9:16` (`1080 × 1920`, 24/30 fps)
-- **Gaya Visual:** Semi-Realistik Anime / 3D Cinematic High-Budget Drama (konsisten dengan identitas karakter Mobile Legends versi kampus modern)
+- **Gaya Visual:** **100% Live-Action Photorealistic C-Drama** (aktor/aktris Asia Timur realistis bergaya drama kampus China/Korea, kamera sinema ARRI Alexa 35mm, bukan anime/3D CGI)
 - **Sistem Suara (VO):** **1 VO Narator Khusus** + **VO Karakter Unik Berbeda-beda** untuk setiap hero (tidak pernah tercampur)
 
 ---

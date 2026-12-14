@@ -31,7 +31,7 @@
   - **[VO: SENIOR PANITIA]** *(gemetar panik)*: "Maaf, Bu! Saya sudah suruh orang mengawasi ketua Pers Kampus itu. Malam ini flashdisk buktinya pasti kami ambil!"
 - **Prompt Gambar (Klip 1A — Wajah Dingin Asli Alice, 9:16):**
   ```text
-  Tight close-up portrait of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes cold and ruthless with zero warmth, burgundy lipstick, wearing a tailored crimson-and-black designer blazer suit and dark pearl drop earrings, dramatic side-lit shadows in a dark walnut-paneled luxury office room, menacing composed authority, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Tight close-up portrait of Alice, 35-year-old elegant East Asian female vice-chancellor with long glossy wavy black hair, piercing dark crimson eyes cold and ruthless with zero warmth, burgundy lipstick, wearing a tailored crimson-and-black designer blazer suit and dark pearl drop earrings, dramatic side-lit shadows in a dark walnut-paneled luxury office room, menacing composed authority, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1A — I2V, 5 dtk):**
   ```text
@@ -53,7 +53,7 @@
   - **[VO: NARATOR]** *(membangun kecurigaan)*: "Jawaban dingin Aamon seolah memberi lampu hijau bagi Alice. Namun tanpa mereka tahu... seseorang sudah berdiri di balik pintu yang sedikit terbuka."
 - **Prompt Gambar (Klip 2B — Aamon Stoik di Dekat Jendela, 9:16):**
   ```text
-  Medium close-up of Aamon, 26-year-old tall aristocratic East Asian male chairman with neatly swept-back dark ash-brown hair and sharp cold steel-blue eyes, unreadable stoic expression, wearing a bespoke midnight-blue three-piece business suit, crisp white dress shirt, dark silk tie, and a distinctive gleaming silver sword-shaped lapel pin on his left collar, standing near tall venetian-blinded office windows with dramatic late-afternoon light streaks, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Aamon, 26-year-old tall aristocratic East Asian male chairman with neatly swept-back dark ash-brown hair and sharp cold steel-blue eyes, unreadable stoic expression, wearing a bespoke midnight-blue three-piece business suit, crisp white dress shirt, dark silk tie, and a distinctive gleaming silver sword-shaped lapel pin on his left collar, standing near tall venetian-blinded office windows with dramatic late-afternoon light streaks, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2B — I2V, 5 dtk):**
   ```text
@@ -76,7 +76,7 @@
   - **[VO: NARATOR]** *(dramatis)*: "Gusion berbalik pergi membanting pintu. Untuk pertama kalinya, sang adik resmi berdiri di pihak yang berlawanan dengan kakaknya sendiri!"
 - **Prompt Gambar (Klip 3C — Gusion Marah pada Kakaknya, 9:16):**
   ```text
-  Close-up portrait of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes burning with fierce anger and disappointment, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, standing in a dark walnut-paneled executive office with dramatic late-afternoon shadows, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Close-up portrait of Gusion, 20-year-old handsome East Asian male university student with sharp spiky dark-brown hair, piercing ice-blue eyes burning with fierce anger and disappointment, sharp jawline, small silver stud earring on left ear, wearing a tailored dark navy and gold-trimmed luxury university blazer jacket over a fitted black t-shirt, standing in a dark walnut-paneled executive office with dramatic late-afternoon shadows, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3C — I2V, 5 dtk):**
   ```text
@@ -101,7 +101,7 @@
   - **[VO: NARATOR]** *(terengah tegang)*: "Dua orang bertopeng langsung menyerbu dari balik pilar! Jika flashdisk itu jatuh ke tangan mereka malam ini... tamatlah seluruh harapan Lesley besok pagi!"
 - **Prompt Gambar (Klip 4A — Alucard Waspada di Parkiran Malam, 9:16):**
   ```text
-  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes narrowing in sudden alert, wearing a fitted dark brown leather jacket over a charcoal henley shirt and campus press lanyard badge, gripping the strap of a dark shoulder bag inside a dimly lit concrete university parking garage at night under cold fluorescent overhead lights, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes narrowing in sudden alert, wearing a fitted dark brown leather jacket over a charcoal henley shirt and campus press lanyard badge, gripping the strap of a dark shoulder bag inside a dimly lit concrete university parking garage at night under cold fluorescent overhead lights, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 4A — I2V, 4 dtk):**
   ```text

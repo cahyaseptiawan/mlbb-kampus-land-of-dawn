@@ -31,7 +31,7 @@
   - **[VO: HARLEY]** *(menyeka mata, tersenyum yakin)*: "Iya, Kak! Harley percaya sama Kakak!"
 - **Prompt Gambar (Klip 1A — Lesley Menguatkan Harley, 9:16):**
   ```text
-  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye filled with warm fierce protectiveness, wearing a neat white collared shirt under a light beige knitted vest inside a warm softly lit modest apartment room, leaning slightly forward reassuringly, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Lesley, 19-year-old East Asian female university freshman with long wavy crimson-red hair, slender black modern eyepatch over her right eye, sharp amber-brown left eye filled with warm fierce protectiveness, wearing a neat white collared shirt under a light beige knitted vest inside a warm softly lit modest apartment room, leaning slightly forward reassuringly, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 1A — I2V, 5 dtk):**
   ```text
@@ -55,7 +55,7 @@
   - **[VO: LESLEY]** *(menahan Chou, suara dingin tajam menatap senior)*: "Jangan, Chou. Jangan kasih mereka alasan buat ngeluarin kita lewat jalur kekerasan. Nikmati aja tawamu hari ini, Kak... **karena besok giliran kamu yang nggak bakal bisa tertawa.**"
 - **Prompt Gambar (Klip 2D — Chou Geram Menahan Emosi, 9:16):**
   ```text
-  Medium close-up of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright dark-brown eyes blazing with righteous anger, jaw clenched, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt in a crowded sunlit university marble corridor with blurred students behind him, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Chou, 20-year-old athletic East Asian male university student with short spiky jet-black hair, bright dark-brown eyes blazing with righteous anger, jaw clenched, wearing an unzipped yellow-and-black sports track jacket over a white crewneck t-shirt in a crowded sunlit university marble corridor with blurred students behind him, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 2D — I2V, 4 dtk):**
   ```text
@@ -76,7 +76,7 @@
   - **[VO: ALUCARD]** *(menekan tombol PLAY di keyboard)*: "Tepat sekali. Aku baru saja minta salinannya dari sopir kantin. Lihat sendiri siapa yang main kotor di balik layar!"
 - **Prompt Gambar (Klip 3A — Alucard Memegang Kartu Memori, 9:16):**
   ```text
-  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes shining with confident determination, slight triumphant smirk, wearing a fitted dark brown leather jacket over a charcoal henley shirt and campus press lanyard badge, holding up a small black SD memory card between two fingers inside the warm sunlit student press club room, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Medium close-up of Alucard, 22-year-old tall East Asian male senior student with layered golden-blonde hair reaching his collar, resolute blue eyes shining with confident determination, slight triumphant smirk, wearing a fitted dark brown leather jacket over a charcoal henley shirt and campus press lanyard badge, holding up a small black SD memory card between two fingers inside the warm sunlit student press club room, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 3A — I2V, 5 dtk):**
   ```text
@@ -103,7 +103,7 @@
   - **[VO: NARATOR]** *(cliffhanger keras)*: "Dan benar saja—di lantai atas rektorat, Alice baru saja memerintahkan orang-orangnya merebut bukti itu malam ini juga!"
 - **Prompt Gambar (Klip 4B — Insert Monitor Dashcam Blazer Merah Marun, 9:16):**
   ```text
-  Close-up shot of a computer monitor displaying slightly grainy security dashcam footage with a small white timestamp "06:44:12" in the corner, showing a dimly lit university side hallway where a figure cropped below the shoulders wearing a tailored crimson-and-black blazer cuff and black high heels hands a thick brown envelope to a male student, crisp monitor frame in foreground, high-budget semi-realistic 3D anime cinematic style, 4K, vertical 9:16 framing.
+  Close-up shot of a computer monitor displaying slightly grainy security dashcam footage with a small white timestamp "06:44:12" in the corner, showing a dimly lit university side hallway where a figure cropped below the shoulders wearing a tailored crimson-and-black blazer cuff and black high heels hands a thick brown envelope to a male student, crisp monitor frame in foreground, 100% photorealistic live-action Chinese campus TV drama film still, real human photography shot on ARRI Alexa 35mm cinema camera, NOT anime, NOT 3D render, NOT CGI, 4K, vertical 9:16 framing.
   ```
 - **Prompt Video (Klip 4B — I2V, 4 dtk):**
   ```text
